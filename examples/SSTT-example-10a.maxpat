@@ -3,8 +3,8 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
@@ -170,7 +170,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 596.0, 118.0, 157.0, 114.0 ],
+                    "patching_rect": [ 602.0, 142.0, 157.0, 114.0 ],
                     "text": "Since we are basically destroying the ambisonic  signal we can reEncode it back to ambisonic domain   by going via an intermediate format called T-format and then to B format /Ambisonic"
                 }
             },
@@ -279,14 +279,14 @@
             {
                 "patchline": {
                     "destination": [ "obj-24", 0 ],
-                    "order": 0,
+                    "order": 1,
                     "source": [ "obj-1", 0 ]
                 }
             },
             {
                 "patchline": {
                     "destination": [ "obj-3", 0 ],
-                    "order": 1,
+                    "order": 0,
                     "source": [ "obj-1", 0 ]
                 }
             },
@@ -369,7 +369,6 @@
             "obj-13::obj-9": [ "ShowCh[5]", "showCh", 0 ],
             "obj-1::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
             "obj-1::obj-20": [ "ShowCh[13]", "showCh", 0 ],
-            "obj-1::obj-3": [ "ambiorder", "ambiorder", 0 ],
             "obj-1::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-1::obj-79": [ "ShowCh[14]", "showCh", 0 ],
             "obj-24::obj-12": [ "ShowCh[21]", "showCh", 0 ],
@@ -377,7 +376,6 @@
             "obj-24::obj-7": [ "waveshpr_drive", "Nigel", 0 ],
             "obj-24::obj-8": [ "waveshpr_gain", "Tufnel", 0 ],
             "obj-2::obj-10": [ "Crossover", "Crossover", 0 ],
-            "obj-2::obj-103::obj-21": [ "speakersetup", "live.menu", 0 ],
             "obj-2::obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-2::obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-2::obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -398,8 +396,11 @@
             "obj-2::obj-46": [ "Sub_ch_vol", "Sub_ch_vol", 0 ],
             "obj-2::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-2::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
+            "obj-2::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
+            "obj-2::obj-62": [ "ambiorder", "ambiorder", 0 ],
             "obj-2::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-2::obj-79": [ "ShowCh[2]", "showCh", 0 ],
+            "obj-2::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
             "obj-3::obj-35": [ "ShowCh[18]", "showCh", 0 ],
             "obj-3::obj-5": [ "drywet", "drywet", 0 ],
             "obj-3::obj-82": [ "ShowChbox[2]", "showCh", 0 ],
@@ -430,11 +431,8 @@
                     "parameter_osc_enabled": 1,
                     "parameter_osc_name": "waveshpr_gain"
                 },
-                "obj-2::obj-103::obj-21": {
-                    "parameter_linknames": 1,
-                    "parameter_longname": "speakersetup",
-                    "parameter_osc_enabled": 1,
-                    "parameter_osc_name": "speakersetup"
+                "obj-2::obj-10": {
+                    "parameter_longname": "Crossover"
                 },
                 "obj-3::obj-35": {
                     "parameter_longname": "ShowCh[18]"

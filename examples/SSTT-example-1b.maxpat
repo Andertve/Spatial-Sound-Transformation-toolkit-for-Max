@@ -3,8 +3,8 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
@@ -18,7 +18,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 416.0, 353.0, 150.0, 47.0 ],
+                    "patching_rect": [ 371.0, 409.0, 150.0, 47.0 ],
                     "text": "Basic ambisonic transformation rotation wapring and focus"
                 }
             },
@@ -95,7 +95,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 544.0, 138.0, 189.0, 114.0 ],
-                    "text": "But can also be a multichannel file or input. This way you can also convert a static multichannel format to the dynamic format of ambisonic, For example a quadrophonic work to ambisonic using a virtual quadrophinc setup ( use open in the encoder)"
+                    "text": "But can also be a multichannel file or input. This way you can also convert a static multichannel format to the dynamic format of ambisonic, For example a quadrophonic work to ambisonic using a virtual quadrophonic setup ( use open in the encoder)"
                 }
             },
             {
@@ -103,14 +103,12 @@
                     "data": {
                         "clips": [
                             {
-                                "absolutepath": "Bari multi M8 pitched_01 (1).wav",
-                                "filename": "Bari multi M8 pitched_01 (1).wav",
+                                "absolutepath": "/Users/anderstveit_1/Documents/Samples_fra_mac/Field/Snow-walk-soft.wav",
+                                "filename": "Snow-walk-soft.wav",
                                 "filekind": "audiofile",
-                                "id": "u005000650",
-                                "loop": 1,
-                                "content_state": {
-                                    "loop": 1
-                                }
+                                "id": "u228004916",
+                                "loop": 0,
+                                "content_state": {                                }
                             }
                         ]
                     },
@@ -281,7 +279,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 356.0, 171.0, 108.0, 37.0 ],
+                    "patching_rect": [ 351.0, 158.0, 108.0, 37.0 ],
                     "text": "Define number of sources"
                 }
             },
@@ -459,12 +457,12 @@
             "obj-12::obj-2": [ "counter-rot", "counter-rot", 0 ],
             "obj-12::obj-20": [ "ShowCh[3]", "showCh", 0 ],
             "obj-12::obj-26": [ "live.toggle[7]", "autorotate", 0 ],
-            "obj-12::obj-38::obj-10": [ "live.numbox[2]", "live.numbox", 0 ],
-            "obj-12::obj-38::obj-15": [ "live.numbox[1]", "live.numbox", 0 ],
-            "obj-12::obj-38::obj-19": [ "live.numbox[3]", "live.numbox", 0 ],
+            "obj-12::obj-38::obj-10": [ "live.numbox[3]", "live.numbox", 0 ],
+            "obj-12::obj-38::obj-15": [ "live.numbox[2]", "live.numbox", 0 ],
+            "obj-12::obj-38::obj-19": [ "live.numbox[4]", "live.numbox", 0 ],
             "obj-12::obj-38::obj-3": [ "live.tab", "live.tab", 0 ],
             "obj-12::obj-38::obj-7": [ "live.numbox", "live.numbox", 0 ],
-            "obj-12::obj-58": [ "live.numbox[4]", "live.numbox[4]", 0 ],
+            "obj-12::obj-58": [ "live.numbox[8]", "live.numbox[4]", 0 ],
             "obj-12::obj-61": [ "live.numbox[5]", "live.numbox[4]", 0 ],
             "obj-12::obj-64": [ "live.numbox[7]", "live.numbox[4]", 0 ],
             "obj-12::obj-79": [ "ShowCh[4]", "showCh", 0 ],
@@ -473,11 +471,9 @@
             "obj-12::obj-93": [ "rot-yaw", "yaw", 0 ],
             "obj-19::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
             "obj-19::obj-20": [ "ShowCh[13]", "showCh", 0 ],
-            "obj-19::obj-3": [ "ambiorder", "ambiorder", 0 ],
             "obj-19::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-19::obj-79": [ "ShowCh[14]", "showCh", 0 ],
             "obj-1::obj-10": [ "Crossover", "Crossover", 0 ],
-            "obj-1::obj-103::obj-21": [ "live.menu", "live.menu", 0 ],
             "obj-1::obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-1::obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-1::obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -498,8 +494,11 @@
             "obj-1::obj-46": [ "Sub_ch_vol", "Sub_ch_vol", 0 ],
             "obj-1::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-1::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
+            "obj-1::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
+            "obj-1::obj-62": [ "ambiorder", "ambiorder", 0 ],
             "obj-1::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-1::obj-79": [ "ShowCh[2]", "showCh", 0 ],
+            "obj-1::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
             "obj-6::obj-18": [ "live.tab[1]", "live.tab", 0 ],
             "obj-6::obj-3": [ "ShowCh[23]", "showCh", 0 ],
             "obj-6::obj-36": [ "live.dial[3]", "Warp", 0 ],
@@ -522,24 +521,26 @@
                 "obj-12::obj-16": {
                     "parameter_longname": "live.toggle[10]"
                 },
+                "obj-12::obj-38::obj-10": {
+                    "parameter_longname": "live.numbox[3]"
+                },
+                "obj-12::obj-38::obj-15": {
+                    "parameter_longname": "live.numbox[2]"
+                },
+                "obj-12::obj-38::obj-19": {
+                    "parameter_longname": "live.numbox[4]"
+                },
+                "obj-12::obj-58": {
+                    "parameter_longname": "live.numbox[8]"
+                },
                 "obj-12::obj-64": {
                     "parameter_longname": "live.numbox[7]"
-                },
-                "obj-19::obj-3": {
-                    "parameter_linknames": 1,
-                    "parameter_longname": "ambiorder",
-                    "parameter_osc_enabled": 1,
-                    "parameter_osc_name": "ambiorder",
-                    "parameter_shortname": "ambiorder"
                 },
                 "obj-1::obj-10": {
                     "parameter_longname": "Crossover",
                     "parameter_osc_enabled": 1,
                     "parameter_osc_name": "Crossover",
                     "parameter_shortname": "Crossover"
-                },
-                "obj-1::obj-103::obj-21": {
-                    "parameter_longname": "live.menu"
                 },
                 "obj-1::obj-14": {
                     "parameter_osc_enabled": 1,

@@ -3,13 +3,13 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 1,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 59.0, 106.0, 1212.0, 760.0 ],
+        "rect": [ 65.0, 242.0, 1212.0, 760.0 ],
         "default_fontface": 1,
         "boxes": [
             {
@@ -30,7 +30,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 491.0, 431.5, 35.0, 24.0 ],
+                    "patching_rect": [ 507.0, 431.0, 35.0, 24.0 ],
                     "text": "d"
                 }
             },
@@ -75,7 +75,7 @@
                     "numoutlets": 1,
                     "offset": [ 0.0, 0.0 ],
                     "outlettype": [ "multichannelsignal" ],
-                    "patching_rect": [ 285.0, 400.0, 197.0, 87.0 ],
+                    "patching_rect": [ 301.0, 399.0, 197.0, 87.0 ],
                     "viewvisibility": 1
                 }
             },
@@ -217,7 +217,7 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "bang" ],
-                    "patching_rect": [ 1051.0, 380.0, 58.0, 22.0 ],
+                    "patching_rect": [ 1042.0, 389.0, 58.0, 22.0 ],
                     "text": "loadbang"
                 }
             },
@@ -433,11 +433,9 @@
         "parameters": {
             "obj-19::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
             "obj-19::obj-20": [ "ShowCh[13]", "showCh", 0 ],
-            "obj-19::obj-3": [ "ambiorder", "ambiorder", 0 ],
             "obj-19::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-19::obj-79": [ "ShowCh[14]", "showCh", 0 ],
             "obj-1::obj-10": [ "Crossover", "Crossover", 0 ],
-            "obj-1::obj-103::obj-21": [ "live.menu", "live.menu", 0 ],
             "obj-1::obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-1::obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-1::obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -458,8 +456,11 @@
             "obj-1::obj-46": [ "Sub_ch_vol", "Sub_ch_vol", 0 ],
             "obj-1::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-1::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
+            "obj-1::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
+            "obj-1::obj-62": [ "ambiorder", "ambiorder", 0 ],
             "obj-1::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-1::obj-79": [ "ShowCh[2]", "showCh", 0 ],
+            "obj-1::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
             "obj-24::obj-35": [ "ShowCh[18]", "showCh", 0 ],
             "obj-24::obj-5": [ "drywet", "drywet", 0 ],
             "obj-24::obj-82": [ "ShowChbox[2]", "showCh", 0 ],
@@ -489,8 +490,8 @@
                 }
             },
             "parameter_overrides": {
-                "obj-1::obj-103::obj-21": {
-                    "parameter_longname": "live.menu"
+                "obj-1::obj-10": {
+                    "parameter_longname": "Crossover"
                 },
                 "obj-24::obj-35": {
                     "parameter_longname": "ShowCh[18]"

@@ -3,8 +3,8 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 1,
             "architecture": "x64",
             "modernui": 1
         },
@@ -14,12 +14,12 @@
             {
                 "box": {
                     "id": "obj-5",
-                    "linecount": 4,
+                    "linecount": 5,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 197.0, 617.0, 368.0, 60.0 ],
-                    "text": "with mc.dac you can define your channel routing using a list object, In this example the loudspeaker setup in the decoder a bit different ( center is ch.2) so we route accordinly+ the sub is dedicated to output 4"
+                    "patching_rect": [ 233.0, 617.0, 368.0, 74.0 ],
+                    "text": "with mc.dac you can define your channel routing using a list object, In this example the loudspeaker setup uses the Ls channel on 4. But I have my sub hardware routed to channel 4 route, so I just route accordingly where the sub is dedicated to output 4 and the Ls to 5, Rs to 6 etc."
                 }
             },
             {
@@ -154,8 +154,8 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 90.0, 617.0, 75.0, 22.0 ],
-                    "text": "1 3 2 5 6 7 8"
+                    "patching_rect": [ 90.0, 617.0, 134.0, 22.0 ],
+                    "text": "1 2 3 5 6 7 8 9 10 11 12"
                 }
             },
             {
@@ -262,11 +262,9 @@
         "parameters": {
             "obj-1::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
             "obj-1::obj-20": [ "ShowCh[13]", "showCh", 0 ],
-            "obj-1::obj-3": [ "ambiorder", "ambiorder", 0 ],
             "obj-1::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-1::obj-79": [ "ShowCh[14]", "showCh", 0 ],
             "obj-2::obj-10": [ "Crossover", "Crossover", 0 ],
-            "obj-2::obj-103::obj-21": [ "speakersetup", "live.menu", 0 ],
             "obj-2::obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-2::obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-2::obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -287,8 +285,11 @@
             "obj-2::obj-46": [ "Sub_ch_vol", "Sub_ch_vol", 0 ],
             "obj-2::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-2::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
+            "obj-2::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
+            "obj-2::obj-62": [ "ambiorder", "ambiorder", 0 ],
             "obj-2::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-2::obj-79": [ "ShowCh[2]", "showCh", 0 ],
+            "obj-2::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
             "parameterbanks": {
                 "0": {
                     "index": 0,
@@ -298,11 +299,8 @@
                 }
             },
             "parameter_overrides": {
-                "obj-2::obj-103::obj-21": {
-                    "parameter_linknames": 1,
-                    "parameter_longname": "speakersetup",
-                    "parameter_osc_enabled": 1,
-                    "parameter_osc_name": "speakersetup"
+                "obj-2::obj-10": {
+                    "parameter_longname": "Crossover"
                 }
             },
             "inherited_shortname": 1

@@ -3,8 +3,8 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 2,
+            "minor": 2,
+            "revision": 0,
             "architecture": "x64",
             "modernui": 1
         },
@@ -86,8 +86,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 18.0, 343.0, 88.0, 51.0 ],
-                    "presentation_linecount": 3,
+                    "patching_rect": [ 18.0, 343.0, 90.0, 51.0 ],
                     "text": "2 process the t format signal"
                 }
             },
@@ -100,7 +99,6 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 459.0, 260.5, 109.0, 51.0 ],
-                    "presentation_linecount": 3,
                     "text": "3 from T-format\nback to Ambisonic"
                 }
             },
@@ -114,7 +112,6 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 42.0, 292.0, 94.0, 37.0 ],
-                    "presentation_linecount": 2,
                     "text": "1 T-format output"
                 }
             },
@@ -149,11 +146,11 @@
                                 "pluginname": "ValhallaSupermassive.vstinfo",
                                 "plugindisplayname": "ValhallaSupermassive",
                                 "pluginsavedname": "",
-                                "pluginsaveduniqueid": 0,
+                                "pluginsaveduniqueid": 1934451059,
                                 "version": 1,
                                 "isbank": 0,
                                 "isbase64": 1,
-                                "blob": "666.CMlaKA....fQPMDZ....ALWSgMG.AL......A........................................HfWVMjLgTk....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVEFanEFarE1T0AWYx0VXyMWZ1UFHvwVcmklaVUlbyk1at0iHw3xLt.iHf.mbkMWYz4TXsUVOhLTZxIWcy0TXp8lbSkmazgVQig1akMmHfzTZ30iHv3RM1XSN4jSN2DCN1XiMvbyMh.BQkwVX4MUdtMVOh.iK0HBHDUFagkmSuQWY8HBLtXyL0jSN4jyM2TCN3XSMyXiHfPTYrEVde0zb8HBLtXyMyLyLyLCM1fCMybSL4TiHfPTYrEVdWElbv0iHv3hMvHSN4jSN3TiLwfCLzfSLh.xPrUVXx0iHw3BLh.hQkUFYhE1Xq0iHv3xM4HSN4jSN3HCNyLCN1HyLh.BQk41boQWd8HBLtLCM4jSN4jSNz.yL4TyL0TiHfbUZjQGZ8HRLt.iHfvza2MTcz0iHv3hLwDSN4jSN4bCM4XiMvPSNh.BRocFZCUGc8HBLtPiLwjSN4jSNvjCMv.SNzHBHM8FYREFck0iHv3hLzLCLv.CLv.yMwTiL0TyMh.RSuQFQkAGcn0iHv3BM3fCLv.CLvTCM3LiMxbyLh.RSuQVY8HBLtHSNwXiM1XSM1byLxTSM4HiHfHUYyUlb1UFYwziHv3hLyfCLv.CLvTCM3LiMxbyLh.hTkMWYxYWYjISOh.iKvHBHRU1bkImckQ1L8HBLt.iHfHUYyUlb1UFYzziHv3BLh.RaogGSuM1Z8HBLh.RcocUZjQGZ8HBNx.iHfTWZHUVZmgFc8HBMyTiHu3C."
+                                "blob": "651.CMlaKA....fQPMDZ....ALWSgMG.AL......A........................................HvSVMjLgXj....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVEFanEFarE1T0AWYx0VXyMWZ1UFHvwVcmklaVUlbyk1at0iHw3xLt.iHf.mbkMWYz4TXsUVOhLTZxIWcy0TXp8lbSkmazgVQig1akMmHfzTZ30iHv3RM1XSN4jSN2DCN1XiMvbyMh.BQkwVX4MUdtMVOh.iK0HBHDUFagkmSuQWY8HBLtXyL0jSN4jyM2TCN3XSMyXiHfPTYrEVde0zb8HRLt.iHfPTYrEVdWElbv0iHv3hMvHSN4jSN3TiLwfCLzfSLh.xPrUVXx0iHw3BLh.hQkUFYhE1Xq0iHv3xM4HSN4jSN3HCNyLCN1HyLh.BQk41boQWd8HBLtLCM4jSN4jSNz.yL4TyL0TiHfbUZjQGZ8HRLt.iHfvza2MTcz0iHv3hLwDSN4jSN4bCM4XiMvPSNh.BRocFZCUGc8HBLtPiLwjSN4jSNvjCMv.SNzHBHM8FYREFck0iHv3hLzLCLv.CLv.yMwTiL0TyMh.RSuQFQkAGcn0iHv3BM3fCLv.CLvTCM3LiMxbyLh.RSuQVY8HBLtHSNwXiM1XSM1byLxTSM4HiHfHUYyUlb1UFYwziHv3hLyfCLv.CLvTCM3LiMxbyLh.hTkMWYxYWYjISOh.iKvHBHRU1bkImckQ1L8HBLt.iHfHUYyUlb1UFYzziHv3BLh.RaogGSuM1Z8HBLh.RcocUZjQGZ8HBNx.iHfTWZHUVZmgFc8HBMyTiHu3C."
                             },
                             "snapshotlist": {
                                 "current_snapshot": 0,
@@ -171,11 +168,11 @@
                                             "pluginname": "ValhallaSupermassive.vstinfo",
                                             "plugindisplayname": "ValhallaSupermassive",
                                             "pluginsavedname": "",
-                                            "pluginsaveduniqueid": 0,
+                                            "pluginsaveduniqueid": 1934451059,
                                             "version": 1,
                                             "isbank": 0,
                                             "isbase64": 1,
-                                            "blob": "666.CMlaKA....fQPMDZ....ALWSgMG.AL......A........................................HfWVMjLgTk....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVEFanEFarE1T0AWYx0VXyMWZ1UFHvwVcmklaVUlbyk1at0iHw3xLt.iHf.mbkMWYz4TXsUVOhLTZxIWcy0TXp8lbSkmazgVQig1akMmHfzTZ30iHv3RM1XSN4jSN2DCN1XiMvbyMh.BQkwVX4MUdtMVOh.iK0HBHDUFagkmSuQWY8HBLtXyL0jSN4jyM2TCN3XSMyXiHfPTYrEVde0zb8HBLtXyMyLyLyLCM1fCMybSL4TiHfPTYrEVdWElbv0iHv3hMvHSN4jSN3TiLwfCLzfSLh.xPrUVXx0iHw3BLh.hQkUFYhE1Xq0iHv3xM4HSN4jSN3HCNyLCN1HyLh.BQk41boQWd8HBLtLCM4jSN4jSNz.yL4TyL0TiHfbUZjQGZ8HRLt.iHfvza2MTcz0iHv3hLwDSN4jSN4bCM4XiMvPSNh.BRocFZCUGc8HBLtPiLwjSN4jSNvjCMv.SNzHBHM8FYREFck0iHv3hLzLCLv.CLv.yMwTiL0TyMh.RSuQFQkAGcn0iHv3BM3fCLv.CLvTCM3LiMxbyLh.RSuQVY8HBLtHSNwXiM1XSM1byLxTSM4HiHfHUYyUlb1UFYwziHv3hLyfCLv.CLvTCM3LiMxbyLh.hTkMWYxYWYjISOh.iKvHBHRU1bkImckQ1L8HBLt.iHfHUYyUlb1UFYzziHv3BLh.RaogGSuM1Z8HBLh.RcocUZjQGZ8HBNx.iHfTWZHUVZmgFc8HBMyTiHu3C."
+                                            "blob": "651.CMlaKA....fQPMDZ....ALWSgMG.AL......A........................................HvSVMjLgXj....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOVEFanEFarE1T0AWYx0VXyMWZ1UFHvwVcmklaVUlbyk1at0iHw3xLt.iHf.mbkMWYz4TXsUVOhLTZxIWcy0TXp8lbSkmazgVQig1akMmHfzTZ30iHv3RM1XSN4jSN2DCN1XiMvbyMh.BQkwVX4MUdtMVOh.iK0HBHDUFagkmSuQWY8HBLtXyL0jSN4jyM2TCN3XSMyXiHfPTYrEVde0zb8HRLt.iHfPTYrEVdWElbv0iHv3hMvHSN4jSN3TiLwfCLzfSLh.xPrUVXx0iHw3BLh.hQkUFYhE1Xq0iHv3xM4HSN4jSN3HCNyLCN1HyLh.BQk41boQWd8HBLtLCM4jSN4jSNz.yL4TyL0TiHfbUZjQGZ8HRLt.iHfvza2MTcz0iHv3hLwDSN4jSN4bCM4XiMvPSNh.BRocFZCUGc8HBLtPiLwjSN4jSNvjCMv.SNzHBHM8FYREFck0iHv3hLzLCLv.CLv.yMwTiL0TyMh.RSuQFQkAGcn0iHv3BM3fCLv.CLvTCM3LiMxbyLh.RSuQVY8HBLtHSNwXiM1XSM1byLxTSM4HiHfHUYyUlb1UFYwziHv3hLyfCLv.CLvTCM3LiMxbyLh.hTkMWYxYWYjISOh.iKvHBHRU1bkImckQ1L8HBLt.iHfHUYyUlb1UFYzziHv3BLh.RaogGSuM1Z8HBLh.RcocUZjQGZ8HBNx.iHfTWZHUVZmgFc8HBMyTiHu3C."
                                         },
                                         "fileref": {
                                             "name": "ValhallaSupermassive",
@@ -312,7 +309,7 @@
                     "lockedsize": 0,
                     "maxclass": "bpatcher",
                     "name": "SSTT-encode.maxpat",
-                    "numinlets": 2,
+                    "numinlets": 3,
                     "numoutlets": 1,
                     "offset": [ 0.0, 0.0 ],
                     "outlettype": [ "multichannelsignal" ],
@@ -443,7 +440,6 @@
             "obj-1::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-1::obj-79": [ "ShowCh[14]", "showCh", 0 ],
             "obj-2::obj-10": [ "Crossover", "Crossover", 0 ],
-            "obj-2::obj-103::obj-21": [ "speakersetup", "live.menu", 0 ],
             "obj-2::obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-2::obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-2::obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -464,18 +460,22 @@
             "obj-2::obj-46": [ "Sub_ch_vol", "Sub_ch_vol", 0 ],
             "obj-2::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-2::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
+            "obj-2::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
             "obj-2::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-2::obj-79": [ "ShowCh[2]", "showCh", 0 ],
-            "obj-68": [ "vst~[41]", "vst~[41]", 0 ],
+            "obj-2::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
+            "obj-68": [ "vst~[43]", "vst~[43]", 0 ],
+            "parameterbanks": {
+                "0": {
+                    "index": 0,
+                    "name": "",
+                    "parameters": [ "-", "-", "-", "-", "-", "-", "-", "-" ],
+                    "buttons": [ "-", "-", "-", "-", "-", "-", "-", "-" ]
+                }
+            },
             "parameter_overrides": {
                 "obj-13::obj-67": {
                     "parameter_longname": "live.menu[39]"
-                },
-                "obj-2::obj-103::obj-21": {
-                    "parameter_linknames": 1,
-                    "parameter_longname": "speakersetup",
-                    "parameter_osc_enabled": 1,
-                    "parameter_osc_name": "speakersetup"
                 }
             },
             "inherited_shortname": 1
