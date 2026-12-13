@@ -14,7 +14,7 @@ So in order for this toolkit to work, do the following:
 2) Install FluComa from the Package Manager in Max
 3) Add the Spatial-Sound-Transformation-toolkit in Packages in Max
 4) In File preferences in Max, add the folder to (+ for adding a folder) the search path
-5) In Max 9 go to extras and find the SSTT overview.
+5) In Max 9 menu, go to the extras menu and find and click SSTT overview.
 6) Do check out the SSTT Example-1 for information of use.
 
 * SSTT works in Max 8 (possible in 7 as well, not tested) with the exception of the param osc object, introduced in Max 9. For the next update (v2), I will switch over to the v8 JavaScript engine from the js objects; this is not compatible with Max 7 and will probably use the param family of objects more so, probably a good idea to upgrade to Max 9.
