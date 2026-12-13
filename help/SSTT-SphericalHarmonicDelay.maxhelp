@@ -3,26 +3,90 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 5,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 34.0, 96.0, 1444.0, 852.0 ],
+        "rect": [ 34.0, 96.0, 1069.0, 852.0 ],
         "boxes": [
+            {
+                "box": {
+                    "clipheight": 20.0,
+                    "data": {
+                        "clips": [
+                            {
+                                "absolutepath": "Klesbørste.wav",
+                                "filename": "Klesbørste.wav",
+                                "filekind": "audiofile",
+                                "id": "u359001684",
+                                "loop": 0,
+                                "content_state": {                                }
+                            },
+                            {
+                                "absolutepath": "EspressoHelling.wav",
+                                "filename": "EspressoHelling.wav",
+                                "filekind": "audiofile",
+                                "id": "u401001616",
+                                "loop": 0,
+                                "content_state": {                                }
+                            },
+                            {
+                                "absolutepath": "Tibetan_Crystal_Singing_Bowl-3_hits_using_rubber_mallet_1.wav",
+                                "filename": "Tibetan_Crystal_Singing_Bowl-3_hits_using_rubber_mallet_1.wav",
+                                "filekind": "audiofile",
+                                "id": "u542001578",
+                                "loop": 0,
+                                "content_state": {                                }
+                            }
+                        ]
+                    },
+                    "id": "obj-6",
+                    "maxclass": "playlist~",
+                    "mode": "basic",
+                    "numinlets": 1,
+                    "numoutlets": 5,
+                    "outlettype": [ "signal", "signal", "signal", "", "dictionary" ],
+                    "parameter_enable": 0,
+                    "patching_rect": [ 86.0, 104.0, 344.0, 58.0 ],
+                    "quality": "basic",
+                    "saved_attribute_attributes": {
+                        "candicane2": {
+                            "expression": ""
+                        },
+                        "candicane3": {
+                            "expression": ""
+                        },
+                        "candicane4": {
+                            "expression": ""
+                        },
+                        "candicane5": {
+                            "expression": ""
+                        },
+                        "candicane6": {
+                            "expression": ""
+                        },
+                        "candicane7": {
+                            "expression": ""
+                        },
+                        "candicane8": {
+                            "expression": ""
+                        }
+                    }
+                }
+            },
             {
                 "box": {
                     "bubble": 1,
                     "bubbleside": 3,
                     "id": "obj-1",
-                    "linecount": 3,
+                    "linecount": 4,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 4.0, 489.0, 83.0, 51.0 ],
-                    "presentation_linecount": 2,
-                    "text": "Set a 100 to hear the effect."
+                    "patching_rect": [ 4.0, 489.0, 86.0, 64.0 ],
+                    "text": "Set to 100% wet  to hear the effect."
                 }
             },
             {
@@ -57,11 +121,12 @@
                     "bubble": 1,
                     "bubbleside": 2,
                     "id": "obj-4",
+                    "linecount": 2,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 480.0, 144.0, 150.0, 39.0 ],
-                    "text": "Click the bang button!"
+                    "patching_rect": [ 485.0, 128.0, 150.0, 52.0 ],
+                    "text": "Select preset, click the bang button!"
                 }
             },
             {
@@ -88,85 +153,6 @@
                     "numoutlets": 0,
                     "patching_rect": [ 580.0, 313.0, 478.0, 200.0 ],
                     "text": "\nThe Spread parameter distributes the pitch intervals across the Ambisonic components (except when a harmonic message is used).\nInterpolate_cents smoothly interpolates from no pitch shift to the values defined in the pitch list.\n\nThe pitch list can be specified as ratios (see Preset 1), as intervals (see Preset 2), or as a combination of both.\nThe Harmonic flag, followed by a value (e.g., 1 or another number), generates a pitch mapping in a harmonics series across the range of Ambisonic channels. Click the bang button after creating a map to apply it.\n\nThe delay component is randomized across the Ambisonic channels."
-                }
-            },
-            {
-                "box": {
-                    "clipheight": 22.0,
-                    "data": {
-                        "clips": [
-                            {
-                                "absolutepath": "Tibetan_Crystal_Singing_Bowl-3_hits_using_rubber_mallet_1.wav",
-                                "filename": "Tibetan_Crystal_Singing_Bowl-3_hits_using_rubber_mallet_1.wav",
-                                "filekind": "audiofile",
-                                "id": "u392013480",
-                                "loop": 0,
-                                "content_state": {                                }
-                            },
-                            {
-                                "absolutepath": "Rivero-MelodicVocals.wav",
-                                "filename": "Rivero-MelodicVocals.wav",
-                                "filekind": "audiofile",
-                                "id": "u803001137",
-                                "loop": 0,
-                                "content_state": {
-                                    "loop": 0
-                                }
-                            },
-                            {
-                                "absolutepath": "/Users/anderstveit_1/Documents/Mesmerism2-materiale/photophone/01-260507_1103.wav",
-                                "filename": "01-260507_1103.wav",
-                                "filekind": "audiofile",
-                                "id": "u387007939",
-                                "selection": [ 0.39285714285714285, 0.6533613445378151 ],
-                                "loop": 0,
-                                "content_state": {                                }
-                            },
-                            {
-                                "absolutepath": "/Users/anderstveit_1/Documents/movingMachines-somax/1-Ossa-metacarpi-Lene-Grenager-Mixed-handedness.wav",
-                                "filename": "1-Ossa-metacarpi-Lene-Grenager-Mixed-handedness.wav",
-                                "filekind": "audiofile",
-                                "id": "u598011208",
-                                "selection": [ 0.32592592592592595, 0.4962962962962963 ],
-                                "loop": 1,
-                                "content_state": {
-                                    "loop": 1
-                                }
-                            }
-                        ]
-                    },
-                    "id": "obj-228",
-                    "maxclass": "playlist~",
-                    "mode": "basic",
-                    "numinlets": 1,
-                    "numoutlets": 5,
-                    "outlettype": [ "signal", "signal", "signal", "", "dictionary" ],
-                    "parameter_enable": 0,
-                    "patching_rect": [ 561.0, 46.0, 531.0, 92.0 ],
-                    "quality": "basic",
-                    "saved_attribute_attributes": {
-                        "candicane2": {
-                            "expression": ""
-                        },
-                        "candicane3": {
-                            "expression": ""
-                        },
-                        "candicane4": {
-                            "expression": ""
-                        },
-                        "candicane5": {
-                            "expression": ""
-                        },
-                        "candicane6": {
-                            "expression": ""
-                        },
-                        "candicane7": {
-                            "expression": ""
-                        },
-                        "candicane8": {
-                            "expression": ""
-                        }
-                    }
                 }
             },
             {
@@ -337,13 +323,13 @@
             {
                 "patchline": {
                     "destination": [ "obj-206", 0 ],
-                    "source": [ "obj-228", 1 ]
+                    "source": [ "obj-6", 1 ]
                 }
             },
             {
                 "patchline": {
                     "destination": [ "obj-206", 0 ],
-                    "source": [ "obj-228", 0 ]
+                    "source": [ "obj-6", 0 ]
                 }
             }
         ],
@@ -374,12 +360,12 @@
             "obj-204::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-204::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
             "obj-204::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
+            "obj-204::obj-62": [ "ambiorder", "ambiorder", 0 ],
             "obj-204::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-204::obj-79": [ "ShowCh[2]", "showCh", 0 ],
             "obj-204::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
             "obj-206::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
             "obj-206::obj-20": [ "ShowCh[13]", "showCh", 0 ],
-            "obj-206::obj-3": [ "ambiorder", "ambiorder", 0 ],
             "obj-206::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-206::obj-79": [ "ShowCh[14]", "showCh", 0 ],
             "obj-207::obj-35": [ "ShowCh[19]", "showCh", 0 ],
@@ -402,6 +388,9 @@
                 },
                 "obj-14::obj-82": {
                     "parameter_longname": "ShowChbox[3]"
+                },
+                "obj-204::obj-10": {
+                    "parameter_longname": "Crossover"
                 }
             },
             "inherited_shortname": 1

@@ -3,15 +3,157 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 132.0, 205.0, 1189.0, 477.0 ],
+        "rect": [ 105.0, 212.0, 900.0, 477.0 ],
         "openinpresentation": 1,
         "boxes": [
+            {
+                "box": {
+                    "fontsize": 10.0,
+                    "id": "obj-78",
+                    "linecount": 2,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 184.0, 397.0, 127.0, 29.0 ],
+                    "presentation": 1,
+                    "presentation_rect": [ 62.0, 140.0, 189.0, 18.0 ],
+                    "text": "ambisonic order,-adjust to change order"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-69",
+                    "maxclass": "newobj",
+                    "numinlets": 2,
+                    "numoutlets": 1,
+                    "outlettype": [ "int" ],
+                    "patching_rect": [ 849.0, 501.0, 29.5, 22.0 ],
+                    "text": "int"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-70",
+                    "maxclass": "newobj",
+                    "numinlets": 0,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 849.0, 451.0, 76.0, 22.0 ],
+                    "text": "r SPTT_load"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-71",
+                    "maxclass": "number",
+                    "numinlets": 1,
+                    "numoutlets": 2,
+                    "outlettype": [ "", "bang" ],
+                    "parameter_enable": 0,
+                    "patching_rect": [ 916.0, 489.0, 50.0, 22.0 ]
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-72",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 887.0, 578.0, 93.0, 22.0 ],
+                    "text": "s orderCh-show"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-75",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 887.0, 542.0, 118.0, 22.0 ],
+                    "text": "expr pow ($i1 + 1\\, 2)"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-76",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 806.0, 543.0, 72.0, 20.0 ],
+                    "text": "𝑁=(𝑀+1)2"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-51",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 740.0, 360.0, 54.0, 22.0 ],
+                    "text": "deferlow"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Ableton Sans Bold",
+                    "fontsize": 14.0,
+                    "id": "obj-62",
+                    "maxclass": "live.numbox",
+                    "numinlets": 1,
+                    "numoutlets": 2,
+                    "outlettype": [ "", "float" ],
+                    "parameter_enable": 1,
+                    "patching_rect": [ 740.0, 335.0, 53.0, 20.0 ],
+                    "presentation": 1,
+                    "presentation_rect": [ 15.0, 139.5, 41.0, 20.0 ],
+                    "saved_attribute_attributes": {
+                        "valueof": {
+                            "parameter_initial": [ 5 ],
+                            "parameter_initial_enable": 1,
+                            "parameter_linknames": 1,
+                            "parameter_longname": "ambiorder",
+                            "parameter_mmax": 9.0,
+                            "parameter_mmin": 1.0,
+                            "parameter_modmode": 3,
+                            "parameter_osc_enabled": 1,
+                            "parameter_osc_name": "ambiorder",
+                            "parameter_shortname": "ambiorder",
+                            "parameter_type": 0,
+                            "parameter_unitstyle": 0
+                        }
+                    },
+                    "varname": "ambiorder"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-64",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 699.0, 418.0, 71.0, 22.0 ],
+                    "text": "s orderNum"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-48",
+                    "maxclass": "newobj",
+                    "numinlets": 2,
+                    "numoutlets": 2,
+                    "outlettype": [ "signal", "signal" ],
+                    "patching_rect": [ 1624.0, 267.0, 61.0, 22.0 ],
+                    "text": "cross~ 80"
+                }
+            },
             {
                 "box": {
                     "fontname": "Arial",
@@ -248,7 +390,7 @@
                     "numoutlets": 4,
                     "outlettype": [ "signal", "", "float", "list" ],
                     "parameter_enable": 1,
-                    "patching_rect": [ 1624.0, 271.0, 65.0, 77.0 ],
+                    "patching_rect": [ 1624.0, 300.0, 65.0, 77.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 1028.0, 31.0, 65.0, 114.0 ],
                     "saved_attribute_attributes": {
@@ -746,7 +888,7 @@
                         "valueof": {
                             "parameter_initial": [ 700 ],
                             "parameter_initial_enable": 1,
-                            "parameter_longname": "Crossover",
+                            "parameter_longname": "live.dial",
                             "parameter_mmax": 1000.0,
                             "parameter_mmin": 10.0,
                             "parameter_modmode": 3,
@@ -829,8 +971,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 4,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -848,8 +990,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 4,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -1457,7 +1599,7 @@
             {
                 "box": {
                     "id": "obj-14",
-                    "lastchannelcount": 5,
+                    "lastchannelcount": 1,
                     "maxclass": "mc.live.gain~",
                     "numinlets": 1,
                     "numoutlets": 4,
@@ -1498,7 +1640,7 @@
                     "saved_object_attributes": {
                         "parameter_enable": 0
                     },
-                    "text": "spat5.hoa.decoder~ @order 5 @outputs 5 @dimension 3D @mc 1 @initwith \"/method energypreserving, /type inphasemaxre\"",
+                    "text": "spat5.hoa.decoder~ @order 5 @outputs 1 @dimension 3D @mc 1 @initwith \"/method energypreserving, /type inphasemaxre\"",
                     "varname": "spat_decode_script"
                 }
             },
@@ -1632,6 +1774,13 @@
             },
             {
                 "patchline": {
+                    "destination": [ "obj-71", 0 ],
+                    "order": 2,
+                    "source": [ "obj-21", 0 ]
+                }
+            },
+            {
+                "patchline": {
                     "destination": [ "obj-13", 0 ],
                     "source": [ "obj-22", 0 ]
                 }
@@ -1714,7 +1863,15 @@
             },
             {
                 "patchline": {
+                    "destination": [ "obj-48", 1 ],
+                    "order": 0,
+                    "source": [ "obj-35", 0 ]
+                }
+            },
+            {
+                "patchline": {
                     "destination": [ "obj-49", 1 ],
+                    "order": 1,
                     "source": [ "obj-35", 0 ]
                 }
             },
@@ -1795,6 +1952,12 @@
             {
                 "patchline": {
                     "destination": [ "obj-46", 0 ],
+                    "source": [ "obj-48", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-48", 0 ],
                     "source": [ "obj-49", 0 ]
                 }
             },
@@ -1802,6 +1965,12 @@
                 "patchline": {
                     "destination": [ "obj-49", 0 ],
                     "source": [ "obj-50", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-64", 0 ],
+                    "source": [ "obj-51", 0 ]
                 }
             },
             {
@@ -1849,6 +2018,12 @@
             },
             {
                 "patchline": {
+                    "destination": [ "obj-51", 0 ],
+                    "source": [ "obj-62", 0 ]
+                }
+            },
+            {
+                "patchline": {
                     "destination": [ "obj-1", 0 ],
                     "source": [ "obj-65", 0 ]
                 }
@@ -1875,8 +2050,34 @@
             },
             {
                 "patchline": {
+                    "destination": [ "obj-71", 0 ],
+                    "source": [ "obj-69", 0 ]
+                }
+            },
+            {
+                "patchline": {
                     "destination": [ "obj-67", 0 ],
                     "source": [ "obj-7", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-69", 0 ],
+                    "source": [ "obj-70", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-69", 1 ],
+                    "order": 1,
+                    "source": [ "obj-71", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-75", 0 ],
+                    "order": 0,
+                    "source": [ "obj-71", 0 ]
                 }
             },
             {
@@ -1887,13 +2088,19 @@
             },
             {
                 "patchline": {
+                    "destination": [ "obj-72", 0 ],
+                    "source": [ "obj-75", 0 ]
+                }
+            },
+            {
+                "patchline": {
                     "destination": [ "obj-19", 1 ],
                     "source": [ "obj-8", 0 ]
                 }
             }
         ],
         "parameters": {
-            "obj-10": [ "Crossover", "Crossover", 0 ],
+            "obj-10": [ "live.dial", "Crossover", 0 ],
             "obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -1915,6 +2122,7 @@
             "obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-58": [ "live.text[13]", "live.text[9]", 0 ],
             "obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
+            "obj-62": [ "ambiorder", "ambiorder", 0 ],
             "obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-79": [ "ShowCh[2]", "showCh", 0 ],
             "obj-83": [ "live.numbox[1]", "live.numbox", 0 ],

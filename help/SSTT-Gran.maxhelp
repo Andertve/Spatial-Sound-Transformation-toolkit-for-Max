@@ -9,7 +9,7 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 250.0, 116.0, 1158.0, 700.0 ],
+        "rect": [ 100.0, 95.0, 1158.0, 700.0 ],
         "boxes": [
             {
                 "box": {
@@ -114,10 +114,10 @@
                                 }
                             },
                             {
-                                "absolutepath": "Bari multi M8 pitched_01 (1).wav",
-                                "filename": "Bari multi M8 pitched_01 (1).wav",
+                                "absolutepath": "dronerolig.aiff",
+                                "filename": "dronerolig.aiff",
                                 "filekind": "audiofile",
-                                "id": "u075002603",
+                                "id": "u697000879",
                                 "loop": 1,
                                 "content_state": {
                                     "loop": 1
@@ -231,7 +231,7 @@
                     "maxclass": "newobj",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 20.0, 659.0, 54.0, 22.0 ],
+                    "patching_rect": [ 20.0, 679.0, 54.0, 22.0 ],
                     "text": "mc.dac~"
                 }
             },
@@ -337,7 +337,6 @@
             "obj-1::obj-5": [ "drywet", "drywet", 0 ],
             "obj-1::obj-82": [ "ShowChbox[2]", "showCh", 0 ],
             "obj-2::obj-10": [ "Crossover", "Crossover", 0 ],
-            "obj-2::obj-103::obj-21": [ "speakersetup", "live.menu", 0 ],
             "obj-2::obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-2::obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-2::obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -358,8 +357,10 @@
             "obj-2::obj-46": [ "Sub_ch_vol", "Sub_ch_vol", 0 ],
             "obj-2::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-2::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
+            "obj-2::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
             "obj-2::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-2::obj-79": [ "ShowCh[2]", "showCh", 0 ],
+            "obj-2::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
             "obj-3::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
             "obj-3::obj-20": [ "ShowCh[13]", "showCh", 0 ],
             "obj-3::obj-3": [ "ambiorder", "ambiorder", 0 ],
@@ -376,9 +377,6 @@
             "parameter_overrides": {
                 "obj-1::obj-35": {
                     "parameter_longname": "ShowCh[18]"
-                },
-                "obj-2::obj-103::obj-21": {
-                    "parameter_longname": "speakersetup"
                 }
             },
             "inherited_shortname": 1
