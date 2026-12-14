@@ -3,14 +3,28 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
         "rect": [ 134.0, 167.0, 1286.0, 700.0 ],
         "boxes": [
+            {
+                "box": {
+                    "bubble": 1,
+                    "bubbleside": 0,
+                    "id": "obj-7",
+                    "linecount": 3,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 544.0, 340.0, 150.0, 66.0 ],
+                    "presentation_linecount": 3,
+                    "text": "Create presets: \nShift+click to save preset Click to recall"
+                }
+            },
             {
                 "box": {
                     "bubble": 1,
@@ -181,12 +195,12 @@
                     "bubble": 1,
                     "bubbleside": 2,
                     "id": "obj-6",
-                    "linecount": 10,
+                    "linecount": 8,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 497.0, 53.0, 263.0, 173.0 ],
-                    "text": "Basically a Spat-granular + t-design encoder, accepts either an ambisonic input or a mono input (It extracts the W channel from the ambisonic input) \n\nThe output is a full sphere ambisonic signal where the grains have been mapped around a virtual sphere, \n\n\n"
+                    "patching_rect": [ 497.0, 53.0, 263.0, 133.0 ],
+                    "text": "Basically a Spat-granular + t-design encoder, accepts either an ambisonic input or a mono input (It extracts the W channel from the ambisonic input) \n\nThe output is a full sphere ambisonic signal where the grains have been mapped around a virtual sphere."
                 }
             },
             {
@@ -323,7 +337,6 @@
             "obj-1::obj-5": [ "drywet", "drywet", 0 ],
             "obj-1::obj-82": [ "ShowChbox[2]", "showCh", 0 ],
             "obj-2::obj-10": [ "Crossover", "Crossover", 0 ],
-            "obj-2::obj-103::obj-21": [ "speakersetup", "live.menu", 0 ],
             "obj-2::obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-2::obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-2::obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -344,11 +357,13 @@
             "obj-2::obj-46": [ "Sub_ch_vol", "Sub_ch_vol", 0 ],
             "obj-2::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-2::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
+            "obj-2::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
+            "obj-2::obj-62": [ "ambiorder", "ambiorder", 0 ],
             "obj-2::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-2::obj-79": [ "ShowCh[2]", "showCh", 0 ],
+            "obj-2::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
             "obj-3::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
             "obj-3::obj-20": [ "ShowCh[13]", "showCh", 0 ],
-            "obj-3::obj-3": [ "ambiorder", "ambiorder", 0 ],
             "obj-3::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-3::obj-79": [ "ShowCh[14]", "showCh", 0 ],
             "parameterbanks": {
@@ -363,8 +378,8 @@
                 "obj-1::obj-35": {
                     "parameter_longname": "ShowCh[18]"
                 },
-                "obj-2::obj-103::obj-21": {
-                    "parameter_longname": "speakersetup"
+                "obj-2::obj-10": {
+                    "parameter_longname": "Crossover"
                 }
             },
             "inherited_shortname": 1

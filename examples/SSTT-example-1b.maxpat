@@ -9,7 +9,7 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 103.0, 188.0, 1198.0, 760.0 ],
+        "rect": [ 180.0, 96.0, 1198.0, 760.0 ],
         "boxes": [
             {
                 "box": {
@@ -18,8 +18,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 371.0, 409.0, 150.0, 47.0 ],
-                    "text": "Basic ambisonic transformation rotation wapring and focus"
+                    "patching_rect": [ 343.5, 418.0, 137.0, 47.0 ],
+                    "text": "Basic ambisonic transformation rotation warping and focus"
                 }
             },
             {
@@ -90,12 +90,12 @@
             {
                 "box": {
                     "id": "obj-13",
-                    "linecount": 8,
+                    "linecount": 9,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 544.0, 138.0, 189.0, 114.0 ],
-                    "text": "But can also be a multichannel file or input. This way you can also convert a static multichannel format to the dynamic format of ambisonic, For example a quadrophonic work to ambisonic using a virtual quadrophonic setup ( use open in the encoder)"
+                    "patching_rect": [ 566.0, 123.0, 189.0, 127.0 ],
+                    "text": "But can also be a multichannel file or input connected straight to the encoder. This way you can also convert a static multichannel format to the dynamic format of ambisonic, For example a quadrophonic work to ambisonic using a virtual quadrophonic setup ( use open in the encoder)"
                 }
             },
             {
@@ -251,11 +251,11 @@
                     "bubble": 1,
                     "fontface": 0,
                     "id": "obj-3",
-                    "linecount": 4,
+                    "linecount": 2,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 365.0, 73.0, 208.0, 64.0 ],
+                    "patching_rect": [ 247.0, 80.5, 343.0, 37.0 ],
                     "text": "single inputs must be packed to a multichannel object, as mc.pack~ in order to use multiple sources in SST-encoder"
                 }
             },

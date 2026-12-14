@@ -4,7 +4,7 @@
         "appversion": {
             "major": 9,
             "minor": 2,
-            "revision": 1,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
@@ -18,7 +18,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 233.0, 617.0, 368.0, 74.0 ],
+                    "patching_rect": [ 233.0, 617.0, 369.0, 74.0 ],
                     "text": "with mc.dac you can define your channel routing using a list object, In this example the loudspeaker setup uses the Ls channel on 4. But I have my sub hardware routed to channel 4 route, so I just route accordingly where the sub is dedicated to output 4 and the Ls to 5, Rs to 6 etc."
                 }
             },
@@ -83,7 +83,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 689.0, 391.0, 152.0, 39.0 ],
-                    "text": "Select a 7.1 setup"
+                    "text": "Select a 7.1.4 setup"
                 }
             },
             {

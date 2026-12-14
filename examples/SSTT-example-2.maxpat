@@ -3,7 +3,7 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
+            "minor": 2,
             "revision": 2,
             "architecture": "x64",
             "modernui": 1
@@ -73,7 +73,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 740.0, 402.0, 36.939392, 24.0 ],
+                    "patching_rect": [ 720.530304, 401.5, 36.939392, 24.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 743.0, 510.0, 37.0, 24.0 ],
                     "text": "e"
@@ -88,7 +88,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 725.0, 197.0, 36.0, 24.0 ],
+                    "patching_rect": [ 721.0, 193.5, 36.0, 24.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 1039.999960899353, 494.16664838790894, 37.0, 24.0 ],
                     "text": "c"
@@ -124,7 +124,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 207.0, 362.0, 36.0, 24.0 ],
+                    "patching_rect": [ 207.0, 354.0, 36.0, 24.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 477.49998235702515, 496.2499816417694, 37.0, 24.0 ],
                     "text": "f"
@@ -139,7 +139,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 820.0, 286.0, 36.939392, 24.0 ],
+                    "patching_rect": [ 804.0, 304.0, 36.939392, 24.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 751.4583052396774, 332.70832121372223, 37.0, 24.0 ],
                     "text": "d"
@@ -169,7 +169,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 384.0, 101.0, 35.0, 24.0 ],
+                    "patching_rect": [ 363.0, 89.0, 35.0, 24.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 621.2499768733978, 99.37499678134918, 36.0, 24.0 ],
                     "text": "a"
@@ -265,7 +265,7 @@
                     "numoutlets": 1,
                     "offset": [ 0.0, 0.0 ],
                     "outlettype": [ "multichannelsignal" ],
-                    "patching_rect": [ 469.0, 258.0, 326.0, 100.0 ],
+                    "patching_rect": [ 469.0, 261.0, 326.0, 100.0 ],
                     "viewvisibility": 1
                 }
             },
@@ -325,7 +325,7 @@
                     "numoutlets": 1,
                     "offset": [ 0.0, 0.0 ],
                     "outlettype": [ "multichannelsignal" ],
-                    "patching_rect": [ 469.0, 167.0, 241.0, 77.0 ],
+                    "patching_rect": [ 469.0, 174.0, 241.0, 77.0 ],
                     "viewvisibility": 1
                 }
             },
@@ -405,7 +405,7 @@
                     "numoutlets": 1,
                     "offset": [ 0.0, 0.0 ],
                     "outlettype": [ "multichannelsignal" ],
-                    "patching_rect": [ 40.0, 56.0, 325.0, 105.0 ],
+                    "patching_rect": [ 40.0, 55.0, 302.0, 106.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 71.87499725818634, 96.87499630451202, 336.4583204984665, 80.99662685394287 ],
                     "viewvisibility": 1
@@ -529,11 +529,9 @@
             "obj-18::obj-79": [ "ShowCh[11]", "showCh", 0 ],
             "obj-19::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
             "obj-19::obj-20": [ "ShowCh[13]", "showCh", 0 ],
-            "obj-19::obj-3": [ "live.numbox[20]", "ambiorder", 0 ],
             "obj-19::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-19::obj-79": [ "ShowCh[14]", "showCh", 0 ],
             "obj-1::obj-10": [ "live.dial", "Crossover", 0 ],
-            "obj-1::obj-103::obj-21": [ "live.menu", "live.menu", 0 ],
             "obj-1::obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-1::obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-1::obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -554,8 +552,11 @@
             "obj-1::obj-46": [ "Sub_ch_vol", "Sub_ch_vol", 0 ],
             "obj-1::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-1::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
+            "obj-1::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
+            "obj-1::obj-62": [ "ambiorder", "ambiorder", 0 ],
             "obj-1::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-1::obj-79": [ "ShowCh[2]", "showCh", 0 ],
+            "obj-1::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
             "obj-2::obj-12": [ "ShowCh[24]", "showCh", 0 ],
             "obj-2::obj-13": [ "ShowCh[25]", "showCh", 0 ],
             "obj-2::obj-26": [ "DelayTime[1]", "DelayTime", 0 ],
@@ -571,10 +572,13 @@
             "obj-4::obj-20": [ "ShowCh[6]", "showCh", 0 ],
             "obj-4::obj-26": [ "live.toggle", "autorotate", 0 ],
             "obj-4::obj-38::obj-10": [ "live.numbox[2]", "live.numbox", 0 ],
-            "obj-4::obj-38::obj-15": [ "live.numbox[1]", "live.numbox", 0 ],
+            "obj-4::obj-38::obj-15": [ "live.numbox[7]", "live.numbox", 0 ],
             "obj-4::obj-38::obj-19": [ "live.numbox[3]", "live.numbox", 0 ],
             "obj-4::obj-38::obj-3": [ "live.tab", "live.tab", 0 ],
             "obj-4::obj-38::obj-7": [ "live.numbox", "live.numbox", 0 ],
+            "obj-4::obj-58": [ "live.numbox[4]", "live.numbox[4]", 0 ],
+            "obj-4::obj-61": [ "live.numbox[5]", "live.numbox[4]", 0 ],
+            "obj-4::obj-64": [ "live.numbox[8]", "live.numbox[4]", 0 ],
             "obj-4::obj-79": [ "ShowCh[7]", "showCh", 0 ],
             "obj-4::obj-91": [ "live.dial[17]", "roll", 0 ],
             "obj-4::obj-92": [ "live.dial[2]", "pitch", 0 ],
@@ -585,15 +589,26 @@
             "obj-5::obj-2": [ "counter-rot", "counter-rot", 0 ],
             "obj-5::obj-20": [ "ShowCh[3]", "showCh", 0 ],
             "obj-5::obj-26": [ "live.toggle[7]", "autorotate", 0 ],
-            "obj-5::obj-38::obj-10": [ "live.numbox[7]", "live.numbox", 0 ],
-            "obj-5::obj-38::obj-15": [ "live.numbox[8]", "live.numbox", 0 ],
-            "obj-5::obj-38::obj-19": [ "live.numbox[9]", "live.numbox", 0 ],
+            "obj-5::obj-38::obj-10": [ "live.numbox[9]", "live.numbox", 0 ],
+            "obj-5::obj-38::obj-15": [ "live.numbox[11]", "live.numbox", 0 ],
+            "obj-5::obj-38::obj-19": [ "live.numbox[10]", "live.numbox", 0 ],
             "obj-5::obj-38::obj-3": [ "live.tab[1]", "live.tab", 0 ],
-            "obj-5::obj-38::obj-7": [ "live.numbox[10]", "live.numbox", 0 ],
+            "obj-5::obj-38::obj-7": [ "live.numbox[12]", "live.numbox", 0 ],
+            "obj-5::obj-58": [ "live.numbox[15]", "live.numbox[4]", 0 ],
+            "obj-5::obj-61": [ "live.numbox[13]", "live.numbox[4]", 0 ],
+            "obj-5::obj-64": [ "live.numbox[14]", "live.numbox[4]", 0 ],
             "obj-5::obj-79": [ "ShowCh[4]", "showCh", 0 ],
             "obj-5::obj-91": [ "live.dial[4]", "roll", 0 ],
             "obj-5::obj-92": [ "live.dial[3]", "pitch", 0 ],
             "obj-5::obj-93": [ "live.dial[7]", "yaw", 0 ],
+            "parameterbanks": {
+                "0": {
+                    "index": 0,
+                    "name": "",
+                    "parameters": [ "-", "-", "-", "-", "-", "-", "-", "-" ],
+                    "buttons": [ "-", "-", "-", "-", "-", "-", "-", "-" ]
+                }
+            },
             "parameter_overrides": {
                 "obj-10::obj-18": {
                     "parameter_longname": "live.tab[3]"
@@ -610,14 +625,8 @@
                 "obj-18::obj-25": {
                     "parameter_longname": "live.toggle[10]"
                 },
-                "obj-19::obj-3": {
-                    "parameter_longname": "live.numbox[20]"
-                },
                 "obj-1::obj-10": {
                     "parameter_longname": "live.dial"
-                },
-                "obj-1::obj-103::obj-21": {
-                    "parameter_longname": "live.menu"
                 },
                 "obj-1::obj-25": {
                     "parameter_invisible": 0,
@@ -673,6 +682,12 @@
                 "obj-4::obj-26": {
                     "parameter_longname": "live.toggle"
                 },
+                "obj-4::obj-38::obj-15": {
+                    "parameter_longname": "live.numbox[7]"
+                },
+                "obj-4::obj-64": {
+                    "parameter_longname": "live.numbox[8]"
+                },
                 "obj-4::obj-79": {
                     "parameter_longname": "ShowCh[7]"
                 },
@@ -704,19 +719,28 @@
                     "parameter_longname": "live.toggle[7]"
                 },
                 "obj-5::obj-38::obj-10": {
-                    "parameter_longname": "live.numbox[7]"
+                    "parameter_longname": "live.numbox[9]"
                 },
                 "obj-5::obj-38::obj-15": {
-                    "parameter_longname": "live.numbox[8]"
+                    "parameter_longname": "live.numbox[11]"
                 },
                 "obj-5::obj-38::obj-19": {
-                    "parameter_longname": "live.numbox[9]"
+                    "parameter_longname": "live.numbox[10]"
                 },
                 "obj-5::obj-38::obj-3": {
                     "parameter_longname": "live.tab[1]"
                 },
                 "obj-5::obj-38::obj-7": {
-                    "parameter_longname": "live.numbox[10]"
+                    "parameter_longname": "live.numbox[12]"
+                },
+                "obj-5::obj-58": {
+                    "parameter_longname": "live.numbox[15]"
+                },
+                "obj-5::obj-61": {
+                    "parameter_longname": "live.numbox[13]"
+                },
+                "obj-5::obj-64": {
+                    "parameter_longname": "live.numbox[14]"
                 },
                 "obj-5::obj-79": {
                     "parameter_longname": "ShowCh[4]"

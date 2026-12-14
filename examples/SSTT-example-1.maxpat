@@ -4,7 +4,7 @@
         "appversion": {
             "major": 9,
             "minor": 2,
-            "revision": 1,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
@@ -15,13 +15,27 @@
                 "box": {
                     "bubble": 1,
                     "bubble_bgcolor": [ 0.733333333333333, 0.831372549019608, 0.694117647058824, 1.0 ],
+                    "id": "obj-8",
+                    "linecount": 3,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 714.0, 293.5, 178.0, 51.0 ],
+                    "presentation_linecount": 3,
+                    "text": "Or you can use ambisonic encoded files directly to the decocer"
+                }
+            },
+            {
+                "box": {
+                    "bubble": 1,
+                    "bubble_bgcolor": [ 0.733333333333333, 0.831372549019608, 0.694117647058824, 1.0 ],
                     "bubbleside": 3,
                     "id": "obj-17",
                     "linecount": 11,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 33.0, 486.0, 185.0, 158.0 ],
+                    "patching_rect": [ 33.0, 486.0, 188.0, 158.0 ],
                     "text": "Define the ambisonic order by entering order number in The Decoder Module  and all the modules you use from this toolkit are dynamically changed to reflect the order and channel count. This information is displayed in the two small number boxes located in the lower‑right corner of all modules."
                 }
             },
@@ -193,7 +207,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 766.0, 51.0, 178.0, 248.0 ],
+                    "patching_rect": [ 759.0, 34.0, 178.0, 248.0 ],
                     "text": "NB\n\nThe bpatcers or modules are based on IRCAM Spat5 for the most although quite a lot a few custom abstractions was made for this toolkit. \n\nHowever all of the specific functionality when it comes handling the order and channelcount dynamically, custom javascript are vital to this toolkit therefore please leave the js files and these bpatchers in the folder where they are, otherwise it will be broken."
                 }
             },
@@ -227,14 +241,13 @@
             {
                 "box": {
                     "bubble": 1,
-                    "bubble_bgcolor": [ 0.733333333333333, 0.831372549019608, 0.694117647058824, 1.0 ],
-                    "bubbleside": 3,
+                    "bubble_bgcolor": [ 0.733333333333333, 0.831372549019608, 0.694117647058824, 0.56 ],
                     "id": "obj-14",
-                    "linecount": 2,
+                    "linecount": 3,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 706.0, 479.0, 153.0, 37.0 ],
+                    "patching_rect": [ 1096.0, 472.5, 101.0, 51.0 ],
                     "text": "Preexisting Loudpspeaker setups"
                 }
             },

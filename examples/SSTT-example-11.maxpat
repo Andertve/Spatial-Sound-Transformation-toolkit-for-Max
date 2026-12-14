@@ -3,7 +3,7 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
+            "minor": 2,
             "revision": 2,
             "architecture": "x64",
             "modernui": 1
@@ -11,17 +11,6 @@
         "classnamespace": "box",
         "rect": [ 134.0, 167.0, 1158.0, 700.0 ],
         "boxes": [
-            {
-                "box": {
-                    "id": "obj-7",
-                    "linecount": 3,
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 59.0, 20.0, 150.0, 47.0 ],
-                    "text": "just a placeholder for defining ambisonic order and channels"
-                }
-            },
             {
                 "box": {
                     "data": {
@@ -81,28 +70,6 @@
                     "numoutlets": 0,
                     "patching_rect": [ 730.0, 163.0, 293.0, 167.0 ],
                     "text": "A spectral filter reconstruction (over time ) in multichannel fomat send to t-format input then encode from t-format to ambisonic where the multichannel inputs are being distributed onto a virtual sphere following the t-design\n\n\nThis is a technique you can use for a mc signals to ambisonic as long as your mc no.of channel correponds to the t-format and ambisonic order:\nThe t-format expetcs 4, 12 ,24, 36, 49, 64, 81,100 and 144 for ambisonic order 1 2 3 4 5 6 7 8 9"
-                }
-            },
-            {
-                "box": {
-                    "bgmode": 0,
-                    "border": 0,
-                    "clickthrough": 0,
-                    "enablehscroll": 0,
-                    "enablevscroll": 0,
-                    "id": "obj-3",
-                    "lockeddragscroll": 0,
-                    "lockedsize": 0,
-                    "maxclass": "bpatcher",
-                    "name": "SSTT-encode.maxpat",
-                    "numinlets": 2,
-                    "numoutlets": 1,
-                    "offset": [ 0.0, 0.0 ],
-                    "outlettype": [ "multichannelsignal" ],
-                    "patching_rect": [ 48.0, 73.5, 303.0, 105.0 ],
-                    "presentation": 1,
-                    "presentation_rect": [ 633.6796875, 217.12890625, 287.0, 108.0 ],
-                    "viewvisibility": 1
                 }
             },
             {
@@ -223,7 +190,7 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
+                            "minor": 2,
                             "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
@@ -375,7 +342,7 @@
                                     "numinlets": 49,
                                     "numoutlets": 1,
                                     "outlettype": [ "multichannelsignal" ],
-                                    "patching_rect": [ 38.0, 645.0, 984.0, 22.0 ],
+                                    "patching_rect": [ 38.0, 645.0, 1022.0, 667.0 ],
                                     "text": "mc.pack~ 49",
                                     "varname": "spectr_pack"
                                 }
@@ -389,7 +356,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 50,
                                     "outlettype": [ "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "signal", "" ],
-                                    "patching_rect": [ 37.0, 587.0, 987.0, 22.0 ],
+                                    "patching_rect": [ 37.0, 587.0, 1024.0, 609.0 ],
                                     "text": "matrix~ 1 49 @ramp 1500",
                                     "varname": "spectr_matrix"
                                 }
@@ -691,6 +658,9 @@
                             },
                             {
                                 "box": {
+                                    "depthbuffer": 1,
+                                    "doublebuffer": 1,
+                                    "fsaa": 0,
                                     "id": "obj-34",
                                     "maxclass": "jit.pwindow",
                                     "numinlets": 1,
@@ -698,6 +668,8 @@
                                     "onscreen": 0,
                                     "outlettype": [ "jit_matrix", "" ],
                                     "patching_rect": [ 334.0, 459.5, 317.0, 38.0 ],
+                                    "pwinoutlettype": 0,
+                                    "stereo": 0,
                                     "sync": 1
                                 }
                             },
@@ -1366,7 +1338,6 @@
             "obj-13::obj-9": [ "ShowCh[5]", "showCh", 0 ],
             "obj-24": [ "live.numbox", "live.numbox", 0 ],
             "obj-2::obj-10": [ "Crossover", "Crossover", 0 ],
-            "obj-2::obj-103::obj-21": [ "speakersetup", "live.menu", 0 ],
             "obj-2::obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-2::obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-2::obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -1387,13 +1358,11 @@
             "obj-2::obj-46": [ "Sub_ch_vol", "Sub_ch_vol", 0 ],
             "obj-2::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-2::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
+            "obj-2::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
+            "obj-2::obj-62": [ "ambiorder", "ambiorder", 0 ],
             "obj-2::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-2::obj-79": [ "ShowCh[2]", "showCh", 0 ],
-            "obj-3::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
-            "obj-3::obj-20": [ "ShowCh[13]", "showCh", 0 ],
-            "obj-3::obj-3": [ "ambiorder", "ambiorder", 0 ],
-            "obj-3::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
-            "obj-3::obj-79": [ "ShowCh[14]", "showCh", 0 ],
+            "obj-2::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
             "parameterbanks": {
                 "0": {
                     "index": 0,
@@ -1405,6 +1374,9 @@
             "parameter_overrides": {
                 "obj-13::obj-67": {
                     "parameter_longname": "live.menu[39]"
+                },
+                "obj-2::obj-10": {
+                    "parameter_longname": "Crossover"
                 }
             },
             "inherited_shortname": 1

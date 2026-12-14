@@ -3,15 +3,89 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 112.0, 117.0, 1371.0, 779.0 ],
+        "rect": [ 107.0, 96.0, 1095.0, 779.0 ],
         "openinpresentation": 1,
         "boxes": [
+            {
+                "box": {
+                    "id": "obj-11",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "bang" ],
+                    "patching_rect": [ 796.0, 61.0, 58.0, 22.0 ],
+                    "text": "loadbang"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Arial",
+                    "fontsize": 11.595187,
+                    "id": "obj-23",
+                    "maxclass": "message",
+                    "numinlets": 2,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 432.0, 35.0, 89.0, 21.0 ],
+                    "text": "window getsize"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-9",
+                    "maxclass": "message",
+                    "numinlets": 2,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 790.0, 184.0, 151.0, 22.0 ],
+                    "text": "107 96 1202 875"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Arial",
+                    "fontsize": 11.595187,
+                    "id": "obj-55",
+                    "maxclass": "message",
+                    "numinlets": 2,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 526.0, 27.0, 261.0, 21.0 ],
+                    "text": "window constrain 107 96 1202 875, window exec"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Arial",
+                    "fontsize": 11.595187,
+                    "id": "obj-4",
+                    "maxclass": "newobj",
+                    "numinlets": 5,
+                    "numoutlets": 5,
+                    "outlettype": [ "", "", "", "", "" ],
+                    "patching_rect": [ 576.0, 98.0, 326.0, 21.0 ],
+                    "text": "route flags size title notitle"
+                }
+            },
+            {
+                "box": {
+                    "fontname": "Arial",
+                    "fontsize": 11.595187,
+                    "id": "obj-32",
+                    "maxclass": "newobj",
+                    "numinlets": 2,
+                    "numoutlets": 2,
+                    "outlettype": [ "", "" ],
+                    "patching_rect": [ 576.0, 70.0, 79.0, 21.0 ],
+                    "text": "route window"
+                }
+            },
             {
                 "box": {
                     "fontname": "Arial",
@@ -97,10 +171,10 @@
                     "lockeddragscroll": 0,
                     "lockedsize": 0,
                     "maxclass": "bpatcher",
-                    "name": "SSTT-ExamplesOverview.maxpat",
-                    "numinlets": 0,
+                    "name": "SSTT-ModuleOverview.maxpat",
+                    "numinlets": 1,
                     "numoutlets": 0,
-                    "offset": [ 0.0, 0.0 ],
+                    "offset": [ -1680.0, 0.0 ],
                     "patching_rect": [ 10.0, 386.0, 1313.0, 724.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 1.0, 264.0, 1361.0, 740.0 ],
@@ -196,7 +270,7 @@
                     "presentation": 1,
                     "presentation_linecount": 3,
                     "presentation_rect": [ 209.0, 149.0, 206.0, 50.0 ],
-                    "text": "A toolkit built around IRCAMs spat5 for exploration spatial sound transformation processes ."
+                    "text": "A toolkit built around IRCAMs spat5 for exploration of spatial sound transformation processes ."
                 }
             },
             {
@@ -257,7 +331,21 @@
             },
             {
                 "patchline": {
+                    "destination": [ "obj-55", 0 ],
+                    "source": [ "obj-11", 0 ]
+                }
+            },
+            {
+                "patchline": {
                     "destination": [ "obj-10", 0 ],
+                    "order": 0,
+                    "source": [ "obj-14", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-2", 0 ],
+                    "order": 1,
                     "source": [ "obj-14", 0 ]
                 }
             },
@@ -265,6 +353,12 @@
                 "patchline": {
                     "destination": [ "obj-16", 0 ],
                     "source": [ "obj-15", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-32", 0 ],
+                    "source": [ "obj-16", 0 ]
                 }
             },
             {
@@ -278,11 +372,35 @@
                     "destination": [ "obj-16", 0 ],
                     "source": [ "obj-19", 0 ]
                 }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-16", 0 ],
+                    "source": [ "obj-23", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-4", 0 ],
+                    "source": [ "obj-32", 0 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-9", 1 ],
+                    "source": [ "obj-4", 1 ]
+                }
+            },
+            {
+                "patchline": {
+                    "destination": [ "obj-16", 0 ],
+                    "source": [ "obj-55", 0 ]
+                }
             }
         ],
         "parameters": {
             "obj-14": [ "live.tab[13]", "live.tab[14]", 0 ],
-            "obj-2::obj-7": [ "live.tab[48]", "live.tab[14]", 0 ],
+            "obj-2::obj-5": [ "live.tab", "live.tab", 0 ],
             "parameterbanks": {
                 "0": {
                     "index": 0,
