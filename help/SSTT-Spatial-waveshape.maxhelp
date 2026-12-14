@@ -3,13 +3,13 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 74.0, 146.0, 1278.0, 759.0 ],
+        "rect": [ 74.0, 100.0, 903.0, 759.0 ],
         "boxes": [
             {
                 "box": {
@@ -35,7 +35,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 35.0, 61.0, 743.0, 60.0 ],
-                    "text": "The module wavshape-distort the Ambisonic exept the W (omni) component, I.e changing Changing the shape of a waveform = adding harmonics ( in frequency domain) It has two parameters, Nigel and Tufnel. ( drive and gain) and they go to 11..\nIt can get very loud!, Waveshaping a ambisonic signal destroys the phase of ambisonic which can be fun, but if you need it back into ambisonic you can use it in combination with Re-encoding module"
+                    "text": "The module wavshape-distort the Ambisonic exept the W (omni) component, I.e changing Changing the shape of a waveform = adding harmonics ( in frequency domain) It has three parameters, Nigel and Tufnel. ( drive and gain) and they go to 11.. and a gain compensation. (on/off) as without It can get very loud! So do turn it on. Waveshaping a ambisonic signal destroys the phase of ambisonic which can be fun, but if you need it back into ambisonic you can use it in combination with Re-encoding module"
                 }
             },
             {
@@ -257,15 +257,14 @@
             "obj-13::obj-9": [ "ShowCh[5]", "showCh", 0 ],
             "obj-1::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
             "obj-1::obj-20": [ "ShowCh[13]", "showCh", 0 ],
-            "obj-1::obj-3": [ "ambiorder", "ambiorder", 0 ],
             "obj-1::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-1::obj-79": [ "ShowCh[14]", "showCh", 0 ],
             "obj-24::obj-12": [ "ShowCh[21]", "showCh", 0 ],
             "obj-24::obj-13": [ "ShowCh[20]", "showCh", 0 ],
+            "obj-24::obj-45": [ "live.toggle", "live.toggle", 0 ],
             "obj-24::obj-7": [ "waveshpr_drive", "Nigel", 0 ],
             "obj-24::obj-8": [ "waveshpr_gain", "Tufnel", 0 ],
             "obj-2::obj-10": [ "Crossover", "Crossover", 0 ],
-            "obj-2::obj-103::obj-21": [ "live.menu", "live.menu", 0 ],
             "obj-2::obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-2::obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-2::obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -286,14 +285,22 @@
             "obj-2::obj-46": [ "Sub_ch_vol", "Sub_ch_vol", 0 ],
             "obj-2::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-2::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
+            "obj-2::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
+            "obj-2::obj-62": [ "ambiorder", "ambiorder", 0 ],
             "obj-2::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-2::obj-79": [ "ShowCh[2]", "showCh", 0 ],
+            "obj-2::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
             "parameterbanks": {
                 "0": {
                     "index": 0,
                     "name": "",
                     "parameters": [ "-", "-", "-", "-", "-", "-", "-", "-" ],
                     "buttons": [ "-", "-", "-", "-", "-", "-", "-", "-" ]
+                }
+            },
+            "parameter_overrides": {
+                "obj-2::obj-10": {
+                    "parameter_longname": "Crossover"
                 }
             },
             "inherited_shortname": 1
