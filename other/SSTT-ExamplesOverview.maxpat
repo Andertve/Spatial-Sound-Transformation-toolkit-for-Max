@@ -3,8 +3,8 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
@@ -21,10 +21,10 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 337.0, 392.0, 378.0, 20.0 ],
+                    "patching_rect": [ 357.5, 390.0, 378.0, 20.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 337.0, 394.0, 378.0, 20.0 ],
-                    "text": "Combining with other spat5 objects."
+                    "presentation_rect": [ 337.0, 393.0, 378.0, 20.0 ],
+                    "text": "- Combining with other spat5 objects."
                 }
             },
             {
@@ -74,7 +74,7 @@
                     "numoutlets": 0,
                     "patching_rect": [ 358.0, 356.0, 462.0, 20.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 337.0, 309.0, 462.0, 20.0 ],
+                    "presentation_rect": [ 337.0, 307.0, 462.0, 20.0 ],
                     "text": "- Even more Re-Encoding - mc synth  in multichannel fomat to ambisonic"
                 }
             },
@@ -89,8 +89,8 @@
                     "numoutlets": 0,
                     "patching_rect": [ 357.0, 423.0, 378.0, 20.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 337.0, 377.0, 378.0, 20.0 ],
-                    "text": "Combining a lot of stuff!"
+                    "presentation_rect": [ 337.0, 371.0, 378.0, 20.0 ],
+                    "text": "- Spherical-HarmonicDelay! "
                 }
             },
             {
@@ -104,7 +104,7 @@
                     "numoutlets": 0,
                     "patching_rect": [ 357.0, 401.0, 378.0, 20.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 337.0, 355.0, 378.0, 20.0 ],
+                    "presentation_rect": [ 337.0, 350.0, 378.0, 20.0 ],
                     "text": "- Spectral Interpolation 1"
                 }
             },
@@ -119,7 +119,7 @@
                     "numoutlets": 0,
                     "patching_rect": [ 357.0, 379.0, 379.0, 20.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 337.0, 334.0, 379.0, 20.0 ],
+                    "presentation_rect": [ 337.0, 329.0, 379.0, 20.0 ],
                     "text": "- Spatial granulation - Spat-granular + t-design encoding"
                 }
             },
@@ -134,7 +134,7 @@
                     "numoutlets": 0,
                     "patching_rect": [ 357.0, 332.0, 462.0, 20.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 337.0, 287.0, 462.0, 20.0 ],
+                    "presentation_rect": [ 337.0, 284.0, 462.0, 20.0 ],
                     "text": "- Even more Re-Encoding - spectral filter in multichannel fomat to ambisonic"
                 }
             },
@@ -149,7 +149,7 @@
                     "numoutlets": 0,
                     "patching_rect": [ 357.0, 309.0, 447.0, 20.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 337.0, 267.0, 447.0, 20.0 ],
+                    "presentation_rect": [ 337.0, 263.0, 447.0, 20.0 ],
                     "text": "- nonlinear processing? no problemo -ReEncoding to the rescue pt.b"
                 }
             },
@@ -164,7 +164,7 @@
                     "numoutlets": 0,
                     "patching_rect": [ 357.0, 285.0, 437.0, 20.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 337.0, 245.0, 437.0, 20.0 ],
+                    "presentation_rect": [ 337.0, 242.0, 437.0, 20.0 ],
                     "text": "- nonlinear processing? no problemo -ReEncoding to the rescue pt.a"
                 }
             },
@@ -328,7 +328,7 @@
                     "inactivetextoffcolor": [ 0.0, 0.0, 0.0, 1.0 ],
                     "inactivetextoncolor": [ 0.0, 0.0, 0.0, 1.0 ],
                     "maxclass": "live.tab",
-                    "num_lines_patching": 17,
+                    "num_lines_patching": 18,
                     "num_lines_presentation": 18,
                     "numinlets": 1,
                     "numoutlets": 3,

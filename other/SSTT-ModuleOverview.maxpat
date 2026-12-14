@@ -3,13 +3,13 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 268.0, 202.0, 859.0, 760.0 ],
+        "rect": [ 619.0, 172.0, 859.0, 760.0 ],
         "openinpresentation": 1,
         "boxes": [
             {
@@ -40,19 +40,19 @@
                     "id": "obj-5",
                     "maxclass": "live.tab",
                     "num_lines_patching": 22,
-                    "num_lines_presentation": 22,
+                    "num_lines_presentation": 23,
                     "numinlets": 1,
                     "numoutlets": 3,
                     "outlettype": [ "", "", "float" ],
                     "parameter_enable": 1,
                     "patching_rect": [ 88.0, 150.0, 346.0, 392.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 39.0, 41.0, 313.0, 435.0 ],
+                    "presentation_rect": [ 39.0, 41.0, 313.0, 462.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
-                            "parameter_enum": [ "SSTT-AmbiCombiner", "SSTT-AmbiSplitter", "SSTT-Decoder-Output", "SSTT-DeCorr", "SSTT-Delay", "SSTT-encode", "SSTT-fbDel", "SSTT-Gran", "SSTT-HOA_Focus", "SSTT-HOA-Blur", "SSTT-MFCCmap", "SSTT-Mixer", "SSTT-Omni-Verb", "SSTT-record", "SSTT-ReEncoder", "SSTT-RingMod", "SSTT-Rotation", "SSTT-Spatial-waveshape", "SSTT-Spectral-Interpolate", "SSTT-SpectrumSplit~", "SSTT-SphericalHarmonicDelay", "SSTT-warp" ],
+                            "parameter_enum": [ "SSTT-AmbiCombiner", "SSTT-AmbiSplitter", "SSTT-Decoder-Output", "SSTT-DeCorr", "SSTT-Delay", "SSTT-encode", "SSTT-fbDel", "SSTT-Gran", "SSTT-HOA_Focus", "SSTT-HOA-Blur", "SSTT-MFCCmap", "SSTT-Mix", "SSTT-Omni-Verb", "SSTT-record", "SSTT-ReEncoder", "SSTT-RingMod", "SSTT-Rotation", "SSTT-SpatReverb", "SSTT-Spatial-waveshape", "SSTT-Spectral-Interpolate", "SSTT-SpectrumSplit~", "SSTT-SphericalHarmonicDelay", "SSTT-warp" ],
                             "parameter_longname": "live.tab",
-                            "parameter_mmax": 21,
+                            "parameter_mmax": 22,
                             "parameter_modmode": 0,
                             "parameter_shortname": "live.tab",
                             "parameter_type": 2,
@@ -77,31 +77,17 @@
             },
             {
                 "box": {
-                    "id": "obj-8",
-                    "linecount": 6,
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 1700.0, 688.0, 151.0, 87.0 ],
-                    "presentation": 1,
-                    "presentation_linecount": 3,
-                    "presentation_rect": [ 1792.0, 493.0, 406.0, 47.0 ],
-                    "text": "\n* It will work in Max 8 but some functions like param osc handling introduced in Max 9 will have to be reprogrammed"
-                }
-            },
-            {
-                "box": {
                     "fontname": "Georgia",
-                    "fontsize": 16.0,
+                    "fontsize": 15.0,
                     "id": "obj-28",
-                    "linecount": 73,
+                    "linecount": 58,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 1483.0, 366.0, 207.0, 1352.0 ],
+                    "patching_rect": [ 1483.0, 366.0, 244.0, 1012.0 ],
                     "presentation": 1,
-                    "presentation_linecount": 28,
-                    "presentation_rect": [ 1792.0, 1.0, 623.0, 534.0 ],
+                    "presentation_linecount": 27,
+                    "presentation_rect": [ 1778.0, 26.0, 606.0, 484.0 ],
                     "text": "Spatial Sound Transformation toolkit for Max, is a collection of Max modules in the form of bpatchers build around IRCAM´s Spat5 library and has been developed throughout my own artistic practice and through lectures and workshops I have given in artistic and creative use of ambisonic over the past years.\n\nCombined with my interest in mapping, sonification and sound transformation have led me to create and explore artistic techniques of using (and misusing) ambisonics and other formats where these techniques emphasize thinking outside the box and establishing a direct relationship between shaping the material and “bending” the sounding space.\n\nThe toolkit offers a range of such methods, where spatiality arises naturally from the sound’s transformation rather than from a choreographed placement of point sources. Additionally, the toolkit simplifies both patching and working with ambisonics by providing automated channel and connection handling.\n\nThe toolkit is developed using Max 9*, spat5 library from Ircam, a few objects from the FluComa library, and javascript. \nSpat5 and FluComa needs to be installed before the use of this toolkit\n\nAs the toolkit is doing automatic handling of ambisonic ordering, channels and connections it is paramount that the included javascripts, abstractions and all related patches in this package are in the specified folder and not moved across as this may break the functionality.  Furthermore there is a chance of bugs and weirdness, and I will update rather infrequently trying to adress any issues or request should there be.\n\nanders.tveit@nmh.no\n\n"
                 }
             },
@@ -116,8 +102,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 4,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
