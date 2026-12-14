@@ -93,7 +93,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 496.0, 109.0, 162.0, 221.0 ],
+                    "patching_rect": [ 359.0, 132.0, 162.0, 221.0 ],
                     "text": "// Route Sub from W (omni  component )from Ambisonic signal, we assume sub bass is omnidirectional, which is true ..but not always. However it is nice trick to have a separate Sub output .\n\nIn this example we want to set the output of the Sub bass signal to a separate output channel  no 4 and use a list object to set the channel routing of the decoded signal to mc.dac~. "
                 }
             },
@@ -120,7 +120,7 @@
                     "numoutlets": 5,
                     "outlettype": [ "signal", "signal", "signal", "", "dictionary" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 35.0, 46.0, 150.0, 30.0 ],
+                    "patching_rect": [ 35.0, 188.0, 150.0, 30.0 ],
                     "quality": "basic",
                     "saved_attribute_attributes": {
                         "candicane2": {
@@ -184,7 +184,7 @@
                     "numoutlets": 1,
                     "offset": [ 0.0, 0.0 ],
                     "outlettype": [ "multichannelsignal" ],
-                    "patching_rect": [ 35.0, 109.0, 328.0, 108.0 ],
+                    "patching_rect": [ 35.0, 251.0, 307.0, 108.0 ],
                     "viewvisibility": 1
                 }
             },

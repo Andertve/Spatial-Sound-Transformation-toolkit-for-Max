@@ -9,8 +9,18 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 102.0, 99.0, 1291.0, 775.0 ],
+        "rect": [ 342.0, 174.0, 1291.0, 775.0 ],
         "boxes": [
+            {
+                "box": {
+                    "id": "obj-6",
+                    "maxclass": "newobj",
+                    "numinlets": 1,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 1155.04, 146.36, 100.0, 22.0 ]
+                }
+            },
             {
                 "box": {
                     "id": "obj-67",
@@ -49,7 +59,7 @@
                     "numoutlets": 2,
                     "offset": [ 0.0, 0.0 ],
                     "outlettype": [ "multichannelsignal", "multichannelsignal" ],
-                    "patching_rect": [ 390.0, 382.5, 297.0, 95.0 ],
+                    "patching_rect": [ 390.0, 389.0, 297.0, 95.0 ],
                     "viewvisibility": 1
                 }
             },
@@ -81,7 +91,7 @@
                     "numoutlets": 1,
                     "offset": [ 0.0, 0.0 ],
                     "outlettype": [ "multichannelsignal" ],
-                    "patching_rect": [ 390.0, 214.0, 184.0, 75.0 ],
+                    "patching_rect": [ 390.0, 218.0, 184.0, 75.0 ],
                     "viewvisibility": 1
                 }
             },
@@ -101,7 +111,7 @@
                     "numoutlets": 1,
                     "offset": [ 0.0, 0.0 ],
                     "outlettype": [ "multichannelsignal" ],
-                    "patching_rect": [ 390.0, 297.0, 191.0, 80.0 ],
+                    "patching_rect": [ 390.0, 304.0, 191.0, 80.0 ],
                     "viewvisibility": 1
                 }
             },
@@ -166,12 +176,12 @@
             {
                 "box": {
                     "id": "obj-11",
-                    "linecount": 8,
+                    "linecount": 12,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 602.0, 142.0, 157.0, 114.0 ],
-                    "text": "Since we are basically destroying the ambisonic  signal we can reEncode it back to ambisonic domain   by going via an intermediate format called T-format and then to B format /Ambisonic"
+                    "patching_rect": [ 602.0, 142.0, 157.0, 167.0 ],
+                    "text": "Since we are basically destroying the ambisonic  signal we can reEncode it back to ambisonic domain   by going via an intermediate format called T-format and then to B format /Ambisonic\n\nps. turn on gain compensation in the wavephr."
                 }
             },
             {
@@ -250,7 +260,7 @@
                     "numoutlets": 1,
                     "offset": [ 0.0, 0.0 ],
                     "outlettype": [ "multichannelsignal" ],
-                    "patching_rect": [ 100.0, 100.0, 326.0, 108.0 ],
+                    "patching_rect": [ 100.0, 100.0, 303.0, 108.0 ],
                     "viewvisibility": 1
                 }
             },
@@ -279,14 +289,14 @@
             {
                 "patchline": {
                     "destination": [ "obj-24", 0 ],
-                    "order": 1,
+                    "order": 0,
                     "source": [ "obj-1", 0 ]
                 }
             },
             {
                 "patchline": {
                     "destination": [ "obj-3", 0 ],
-                    "order": 0,
+                    "order": 1,
                     "source": [ "obj-1", 0 ]
                 }
             },
@@ -373,6 +383,7 @@
             "obj-1::obj-79": [ "ShowCh[14]", "showCh", 0 ],
             "obj-24::obj-12": [ "ShowCh[21]", "showCh", 0 ],
             "obj-24::obj-13": [ "ShowCh[20]", "showCh", 0 ],
+            "obj-24::obj-45": [ "live.toggle", "live.toggle", 0 ],
             "obj-24::obj-7": [ "waveshpr_drive", "Nigel", 0 ],
             "obj-24::obj-8": [ "waveshpr_gain", "Tufnel", 0 ],
             "obj-2::obj-10": [ "Crossover", "Crossover", 0 ],
