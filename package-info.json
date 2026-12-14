@@ -12,7 +12,7 @@
   "extends": "",
   "extensible": 0,
   "max_version_min": "8.0.0",
-  "max_version_max": "none",
+  "max_version_max": "",
   "os": {
     "macintosh": {
       "min_version": "none",
@@ -24,7 +24,7 @@
     }
   },
   "package_extra": {
-    "copyright": "-"
+    "copyright": "at"
   },
   "filelist": {
     "modules": [
@@ -34,7 +34,7 @@
       "SSTT-Decoder-Output.maxpat",
       "SSTT-Delay.maxpat",
       "SSTT-Gran.maxpat",
-      "SSTT-HOA-Blur.maxpat",
+     "SSTT-SphericalHarmonicDelay.maxpat",
       "SSTT-HOA_Focus.maxpat",
       "SSTT-MFCCmap.maxpat",
       "SSTT-Mixer.maxpat",
@@ -50,10 +50,12 @@
       "SSTT-encode.maxpat",
       "SSTT-fbDel.maxpat",
       "SSTT-record.maxpat",
+      "SSTT-SpatReverb.maxpat",
       "SSTT-warp.maxpat"
     ],
     "examples": [
       "SSTT-example-1.maxpat",
+      "SSTT-example-1b.maxpat",
       "SSTT-example-2.maxpat",
       "SSTT-example-3.maxpat",
       "SSTT-example-4.maxpat",
@@ -68,7 +70,8 @@
       "SSTT-example-11b.maxpat",
       "SSTT-example-12.maxpat",
       "SSTT-example-13.maxpat",
-      "SSTT-example-14.maxpat"
+      "SSTT-example-14.maxpat",
+      "SSTT-example-15.maxpat"
     ],
     "media": [
       "Bari multi M8 pitched_01 (1).wav",
@@ -78,7 +81,11 @@
       "Meccano opptrekk 2 (nærmere) .aif",
       "bsclarinetsAirsnd3.aif",
       "hobbyvev.wav",
-      "preparert piano 01.wav"
+      "preparert piano 01.wav",
+      "ModuleOverview.png",
+      "Norwegian_Hardanger_Fiddle_Music.wav",
+      "Tibetan_Crystal_Singing_Bowl-3_hits_using_rubber_mallet_1.wav"
+      
     ],
     "snippets": [
       "SSTT-Ambi-Combiner.maxsnip",
@@ -97,6 +104,8 @@
       "SSTT-Spat-Warp.maxsnip",
       "SSTT-SpatHOABlur.maxsnip",
       "SSTT-Spat_gran.maxsnip",
+      "SSTT-record.maxpat",
+      "SSTT-SpatReverb.maxpat",
       "SSTT-SpatialWaveshapr.maxsnip",
       "SSTT-SpatVirtualSpeakers.maxsnip",
       "SSTT-Spectral-Interpol.maxsnip",
@@ -124,7 +133,10 @@
       "sptt-hoa-rotate.js",
       "sptt-spectral-interp_spat.js",
       "virtual-speaker-setup.js",
-      "warp-setup.js"
+      "warp-setup.js",
+      "harmGen.js",
+      "harmGenerator.js",
+      "spatReverb_setup"
     ],
     "extras": [
       "SSTT-overview.maxpat",
