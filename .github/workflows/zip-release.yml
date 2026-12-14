@@ -1,0 +1,41 @@
+name: Zip and release
+
+on:
+  push:
+    branches: [main]      # runs on every push to main
+  workflow_dispatch:      # lets you also run it by hand from the Actions tab
+
+permissions:
+  contents: write         # needed to create and delete releases
+
+# If you push twice quickly, wait for the first run to finish
+# instead of having two runs replace the release at the same time
+concurrency:
+  group: zip-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Zip all files and folders
+        # git archive zips everything that's committed, without the .git folder,
+        # and skips anything marked export-ignore in .gitattributes
+        run: git archive --format=zip --output="${{ github.event.repository.name }}.zip" HEAD
+
+      - name: Replace the "latest" release with a new one
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Delete the old release and its tag (ignore the error if it doesn't exist yet)
+          gh release delete latest --cleanup-tag -y || true
+
+          # Create the release again, pointing at the newest commit, with the zip attached
+          gh release create latest "${{ github.event.repository.name }}.zip" \
+            --title "Latest build" \
+            --notes "Built from commit ${{ github.sha }} on $(date -u '+%Y-%m-%d %H:%M UTC')" \
+            --target "${{ github.sha }}" \
+            --latest
