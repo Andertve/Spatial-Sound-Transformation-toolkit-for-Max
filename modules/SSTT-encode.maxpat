@@ -62,21 +62,6 @@
             },
             {
                 "box": {
-                    "id": "obj-3",
-                    "linecount": 2,
-                    "maxclass": "newobj",
-                    "numinlets": 1,
-                    "numoutlets": 2,
-                    "outlettype": [ "multichannelsignal", "" ],
-                    "patching_rect": [ 507.0, 173.5, 136.0, 35.0 ],
-                    "saved_object_attributes": {
-                        "parameter_enable": 0
-                    },
-                    "text": "spat5.early~ @inputs 1 @channels 36 @mc 1"
-                }
-            },
-            {
-                "box": {
                     "bubble": 1,
                     "bubbleside": 3,
                     "fontsize": 9.5,
@@ -108,18 +93,18 @@
                             "parameter_initial": [ 1 ],
                             "parameter_initial_enable": 1,
                             "parameter_linknames": 1,
-                            "parameter_longname": "ambiorder[1]",
-                            "parameter_mmax": 9.0,
+                            "parameter_longname": "inputs",
+                            "parameter_mmax": 10000.0,
                             "parameter_mmin": 1.0,
                             "parameter_modmode": 3,
                             "parameter_osc_enabled": 1,
                             "parameter_osc_name": "numsource",
-                            "parameter_shortname": "ambiorder",
+                            "parameter_shortname": "inputs",
                             "parameter_type": 0,
                             "parameter_unitstyle": 0
                         }
                     },
-                    "varname": "ambiorder[1]"
+                    "varname": "inputs"
                 }
             },
             {
@@ -429,7 +414,7 @@
             },
             {
                 "patchline": {
-                    "destination": [ "obj-16", 0 ],
+                    "destination": [ "obj-9", 0 ],
                     "source": [ "obj-13", 0 ]
                 }
             },
@@ -503,7 +488,7 @@
             }
         ],
         "parameters": {
-            "obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
+            "obj-16": [ "inputs", "inputs", 0 ],
             "obj-20": [ "ShowCh[13]", "showCh", 0 ],
             "obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-79": [ "ShowCh[14]", "showCh", 0 ],
