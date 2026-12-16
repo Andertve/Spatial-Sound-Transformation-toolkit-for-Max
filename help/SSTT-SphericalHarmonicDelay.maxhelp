@@ -364,7 +364,7 @@
             "obj-204::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-204::obj-79": [ "ShowCh[2]", "showCh", 0 ],
             "obj-204::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
-            "obj-206::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
+            "obj-206::obj-16": [ "ambiorder[1]", "inputs", 0 ],
             "obj-206::obj-20": [ "ShowCh[13]", "showCh", 0 ],
             "obj-206::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-206::obj-79": [ "ShowCh[14]", "showCh", 0 ],
@@ -391,6 +391,9 @@
                 },
                 "obj-204::obj-10": {
                     "parameter_longname": "Crossover"
+                },
+                "obj-206::obj-16": {
+                    "parameter_longname": "ambiorder[1]"
                 }
             },
             "inherited_shortname": 1

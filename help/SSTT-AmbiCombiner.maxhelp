@@ -3,13 +3,13 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 59.0, 100.0, 869.0, 759.0 ],
+        "rect": [ 59.0, 100.0, 1191.0, 759.0 ],
         "boxes": [
             {
                 "box": {
@@ -266,13 +266,11 @@
             }
         ],
         "parameters": {
-            "obj-19::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
+            "obj-19::obj-16": [ "ambiorder[1]", "inputs", 0 ],
             "obj-19::obj-20": [ "ShowCh[13]", "showCh", 0 ],
-            "obj-19::obj-3": [ "ambiorder", "ambiorder", 0 ],
             "obj-19::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-19::obj-79": [ "ShowCh[14]", "showCh", 0 ],
             "obj-1::obj-10": [ "Crossover", "Crossover", 0 ],
-            "obj-1::obj-103::obj-21": [ "live.menu", "live.menu", 0 ],
             "obj-1::obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-1::obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-1::obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -293,8 +291,11 @@
             "obj-1::obj-46": [ "Sub_ch_vol", "Sub_ch_vol", 0 ],
             "obj-1::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-1::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
+            "obj-1::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
+            "obj-1::obj-62": [ "ambiorder", "ambiorder", 0 ],
             "obj-1::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-1::obj-79": [ "ShowCh[2]", "showCh", 0 ],
+            "obj-1::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
             "obj-6::obj-24": [ "ShowCh[29]", "showCh", 0 ],
             "obj-6::obj-79": [ "ShowCh[30]", "showCh", 0 ],
             "obj-7::obj-24": [ "ShowCh[4]", "showCh", 0 ],
@@ -313,6 +314,12 @@
                 }
             },
             "parameter_overrides": {
+                "obj-19::obj-16": {
+                    "parameter_longname": "ambiorder[1]"
+                },
+                "obj-1::obj-10": {
+                    "parameter_longname": "Crossover"
+                },
                 "obj-7::obj-24": {
                     "parameter_longname": "ShowCh[4]"
                 },

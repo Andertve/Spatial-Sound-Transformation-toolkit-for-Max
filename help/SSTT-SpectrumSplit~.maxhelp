@@ -3,13 +3,13 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 59.0, 114.0, 1201.0, 759.0 ],
+        "rect": [ 59.0, 100.0, 1201.0, 759.0 ],
         "boxes": [
             {
                 "box": {
@@ -35,7 +35,6 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 35.0, 61.0, 639.0, 60.0 ],
-                    "presentation_linecount": 6,
                     "text": "Splits the source sound into frequency multichannel bands 50-band resonance filter with 50 channels. I.e. each channel, one freq band. Accepts  mono,multchannel or ambisonic sources. \nThe Frequency band and corresponding channels are then encoded into ambisonics as as virtual sources. \nThe virtual sources are distributed by Fibonacci spiral.  use Open too see the distribution"
                 }
             },
@@ -141,28 +140,6 @@
                     "clickthrough": 0,
                     "enablehscroll": 0,
                     "enablevscroll": 0,
-                    "id": "obj-19",
-                    "lockeddragscroll": 0,
-                    "lockedsize": 0,
-                    "maxclass": "bpatcher",
-                    "name": "SSTT-encode.maxpat",
-                    "numinlets": 2,
-                    "numoutlets": 1,
-                    "offset": [ 0.0, 0.0 ],
-                    "outlettype": [ "multichannelsignal" ],
-                    "patching_rect": [ 844.0, 76.0, 305.0, 111.0 ],
-                    "presentation": 1,
-                    "presentation_rect": [ 71.87499725818634, 96.87499630451202, 336.4583204984665, 80.99662685394287 ],
-                    "viewvisibility": 1
-                }
-            },
-            {
-                "box": {
-                    "bgmode": 0,
-                    "border": 0,
-                    "clickthrough": 0,
-                    "enablehscroll": 0,
-                    "enablevscroll": 0,
                     "id": "obj-1",
                     "lockeddragscroll": 0,
                     "lockedsize": 0,
@@ -206,13 +183,7 @@
             }
         ],
         "parameters": {
-            "obj-19::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
-            "obj-19::obj-20": [ "ShowCh[13]", "showCh", 0 ],
-            "obj-19::obj-3": [ "ambiorder", "ambiorder", 0 ],
-            "obj-19::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
-            "obj-19::obj-79": [ "ShowCh[14]", "showCh", 0 ],
             "obj-1::obj-10": [ "Crossover", "Crossover", 0 ],
-            "obj-1::obj-103::obj-21": [ "live.menu", "live.menu", 0 ],
             "obj-1::obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-1::obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-1::obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -233,8 +204,11 @@
             "obj-1::obj-46": [ "Sub_ch_vol", "Sub_ch_vol", 0 ],
             "obj-1::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-1::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
+            "obj-1::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
+            "obj-1::obj-62": [ "ambiorder", "ambiorder", 0 ],
             "obj-1::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-1::obj-79": [ "ShowCh[2]", "showCh", 0 ],
+            "obj-1::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
             "obj-4::obj-3": [ "gain_spc", "Gain", 0 ],
             "obj-4::obj-58": [ "live.text[22]", "live.text[9]", 0 ],
             "obj-4::obj-7": [ "ShowCh[15]", "showCh", 0 ],
@@ -246,6 +220,11 @@
                     "name": "",
                     "parameters": [ "-", "-", "-", "-", "-", "-", "-", "-" ],
                     "buttons": [ "-", "-", "-", "-", "-", "-", "-", "-" ]
+                }
+            },
+            "parameter_overrides": {
+                "obj-1::obj-10": {
+                    "parameter_longname": "Crossover"
                 }
             },
             "inherited_shortname": 1

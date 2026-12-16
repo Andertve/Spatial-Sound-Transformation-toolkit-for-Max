@@ -21,7 +21,6 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 763.0, 375.0, 207.0, 33.0 ],
-                    "presentation_linecount": 2,
                     "text": "Presets from spat5.flux.reverb.presets"
                 }
             },
@@ -222,7 +221,7 @@
             }
         ],
         "parameters": {
-            "obj-19::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
+            "obj-19::obj-16": [ "ambiorder[1]", "inputs", 0 ],
             "obj-19::obj-20": [ "ShowCh[13]", "showCh", 0 ],
             "obj-19::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-19::obj-79": [ "ShowCh[14]", "showCh", 0 ],
@@ -275,6 +274,9 @@
                 }
             },
             "parameter_overrides": {
+                "obj-19::obj-16": {
+                    "parameter_longname": "ambiorder[1]"
+                },
                 "obj-2::obj-20::obj-33": {
                     "parameter_longname": "live.tab[3]"
                 },

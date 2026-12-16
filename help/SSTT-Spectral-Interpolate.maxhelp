@@ -3,13 +3,13 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 218.0, 99.0, 1245.0, 785.0 ],
+        "rect": [ 100.0, 99.0, 1245.0, 785.0 ],
         "boxes": [
             {
                 "box": {
@@ -129,7 +129,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 524.0, 509.0, 224.0, 39.0 ],
+                    "patching_rect": [ 524.0, 509.0, 226.0, 39.0 ],
                     "text": "Rightmost Output a multichannel signal. "
                 }
             },
@@ -328,7 +328,6 @@
             "obj-20::obj-67": [ "live.menu[39]", "live.menu[13]", 0 ],
             "obj-20::obj-79": [ "ShowCh[3]", "showCh", 0 ],
             "obj-2::obj-10": [ "Crossover", "Crossover", 0 ],
-            "obj-2::obj-103::obj-21": [ "speakersetup", "live.menu", 0 ],
             "obj-2::obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-2::obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-2::obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -349,11 +348,13 @@
             "obj-2::obj-46": [ "Sub_ch_vol", "Sub_ch_vol", 0 ],
             "obj-2::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-2::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
+            "obj-2::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
+            "obj-2::obj-62": [ "ambiorder", "ambiorder", 0 ],
             "obj-2::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-2::obj-79": [ "ShowCh[2]", "showCh", 0 ],
-            "obj-3::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
+            "obj-2::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
+            "obj-3::obj-16": [ "ambiorder[1]", "inputs", 0 ],
             "obj-3::obj-20": [ "ShowCh[13]", "showCh", 0 ],
-            "obj-3::obj-3": [ "ambiorder", "ambiorder", 0 ],
             "obj-3::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-3::obj-79": [ "ShowCh[14]", "showCh", 0 ],
             "parameterbanks": {
@@ -372,8 +373,11 @@
                 "obj-20::obj-79": {
                     "parameter_longname": "ShowCh[3]"
                 },
-                "obj-2::obj-103::obj-21": {
-                    "parameter_longname": "speakersetup"
+                "obj-2::obj-10": {
+                    "parameter_longname": "Crossover"
+                },
+                "obj-3::obj-16": {
+                    "parameter_longname": "ambiorder[1]"
                 }
             },
             "inherited_shortname": 1

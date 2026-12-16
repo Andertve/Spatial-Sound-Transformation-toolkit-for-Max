@@ -3,13 +3,13 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 78.0, 193.0, 1199.0, 760.0 ],
+        "rect": [ 78.0, 100.0, 1199.0, 760.0 ],
         "boxes": [
             {
                 "box": {
@@ -35,7 +35,6 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 20.0, 55.0, 494.0, 60.0 ],
-                    "presentation_linecount": 3,
                     "text": "the Spatial RM ringmodulates the Spherical components in Ambisonic either in harmonic ratios or in an fm modulated ratio (chaotic)\nI.e timbre and spatial properties are tied.\n"
                 }
             },
@@ -201,13 +200,11 @@
             "obj-12::obj-36": [ "RM_freq", "Frequency", 0 ],
             "obj-12::obj-5": [ "live.tab[3]", "live.tab", 0 ],
             "obj-12::obj-79": [ "ShowCh[3]", "showCh", 0 ],
-            "obj-19::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
+            "obj-19::obj-16": [ "ambiorder[1]", "inputs", 0 ],
             "obj-19::obj-20": [ "ShowCh[13]", "showCh", 0 ],
-            "obj-19::obj-3": [ "ambiorder", "ambiorder", 0 ],
             "obj-19::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-19::obj-79": [ "ShowCh[14]", "showCh", 0 ],
             "obj-1::obj-10": [ "Crossover", "Crossover", 0 ],
-            "obj-1::obj-103::obj-21": [ "live.menu", "live.menu", 0 ],
             "obj-1::obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-1::obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-1::obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -228,8 +225,11 @@
             "obj-1::obj-46": [ "Sub_ch_vol", "Sub_ch_vol", 0 ],
             "obj-1::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-1::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
+            "obj-1::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
+            "obj-1::obj-62": [ "ambiorder", "ambiorder", 0 ],
             "obj-1::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-1::obj-79": [ "ShowCh[2]", "showCh", 0 ],
+            "obj-1::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
             "parameterbanks": {
                 "0": {
                     "index": 0,
@@ -255,21 +255,14 @@
                 "obj-12::obj-79": {
                     "parameter_longname": "ShowCh[3]"
                 },
-                "obj-19::obj-3": {
-                    "parameter_linknames": 1,
-                    "parameter_longname": "ambiorder",
-                    "parameter_osc_enabled": 1,
-                    "parameter_osc_name": "ambiorder",
-                    "parameter_shortname": "ambiorder"
+                "obj-19::obj-16": {
+                    "parameter_longname": "ambiorder[1]"
                 },
                 "obj-1::obj-10": {
                     "parameter_longname": "Crossover",
                     "parameter_osc_enabled": 1,
                     "parameter_osc_name": "Crossover",
                     "parameter_shortname": "Crossover"
-                },
-                "obj-1::obj-103::obj-21": {
-                    "parameter_longname": "live.menu"
                 },
                 "obj-1::obj-14": {
                     "parameter_osc_enabled": 1,

@@ -3,13 +3,13 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 134.0, 167.0, 1182.0, 776.0 ],
+        "rect": [ 100.0, 100.0, 1182.0, 776.0 ],
         "boxes": [
             {
                 "box": {
@@ -335,13 +335,11 @@
             }
         ],
         "parameters": {
-            "obj-19::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
+            "obj-19::obj-16": [ "ambiorder[1]", "inputs", 0 ],
             "obj-19::obj-20": [ "ShowCh[13]", "showCh", 0 ],
-            "obj-19::obj-3": [ "ambiorder", "ambiorder", 0 ],
             "obj-19::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-19::obj-79": [ "ShowCh[14]", "showCh", 0 ],
             "obj-1::obj-10": [ "Crossover", "Crossover", 0 ],
-            "obj-1::obj-103::obj-21": [ "live.menu", "live.menu", 0 ],
             "obj-1::obj-12": [ "live.menu[8]", "live.menu[2]", 0 ],
             "obj-1::obj-14": [ "mc.live.gain~[2]", "loudspeakers", 0 ],
             "obj-1::obj-22::obj-102": [ "live.toggle[436]", "live.toggle", 0 ],
@@ -362,8 +360,11 @@
             "obj-1::obj-46": [ "Sub_ch_vol", "Sub_ch_vol", 0 ],
             "obj-1::obj-55": [ "live.toggle[19]", "live.toggle[2]", 0 ],
             "obj-1::obj-58": [ "live.text[13]", "live.text[9]", 0 ],
+            "obj-1::obj-61": [ "live.menu[4]", "live.menu[4]", 0 ],
+            "obj-1::obj-62": [ "ambiorder", "ambiorder", 0 ],
             "obj-1::obj-7": [ "live.menu[5]", "live.menu[1]", 0 ],
             "obj-1::obj-79": [ "ShowCh[2]", "showCh", 0 ],
+            "obj-1::obj-83": [ "live.numbox[1]", "live.numbox", 0 ],
             "obj-24::obj-35": [ "ShowCh[18]", "showCh", 0 ],
             "obj-24::obj-5": [ "drywet", "drywet", 0 ],
             "obj-24::obj-82": [ "ShowChbox[2]", "showCh", 0 ],
@@ -378,13 +379,13 @@
             "obj-5::obj-20": [ "ShowCh[6]", "showCh", 0 ],
             "obj-5::obj-26": [ "autorotate", "autorotate", 0 ],
             "obj-5::obj-38::obj-10": [ "live.numbox[2]", "live.numbox", 0 ],
-            "obj-5::obj-38::obj-15": [ "live.numbox[1]", "live.numbox", 0 ],
+            "obj-5::obj-38::obj-15": [ "live.numbox[7]", "live.numbox", 0 ],
             "obj-5::obj-38::obj-19": [ "live.numbox[3]", "live.numbox", 0 ],
             "obj-5::obj-38::obj-3": [ "live.tab[3]", "live.tab", 0 ],
             "obj-5::obj-38::obj-7": [ "live.numbox", "live.numbox", 0 ],
             "obj-5::obj-58": [ "live.numbox[4]", "live.numbox[4]", 0 ],
             "obj-5::obj-61": [ "live.numbox[5]", "live.numbox[4]", 0 ],
-            "obj-5::obj-64": [ "live.numbox[7]", "live.numbox[4]", 0 ],
+            "obj-5::obj-64": [ "live.numbox[8]", "live.numbox[4]", 0 ],
             "obj-5::obj-79": [ "ShowCh[15]", "showCh", 0 ],
             "obj-5::obj-91": [ "rot-roll", "roll", 0 ],
             "obj-5::obj-92": [ "rot-pitch", "pitch", 0 ],
@@ -398,8 +399,11 @@
                 }
             },
             "parameter_overrides": {
-                "obj-1::obj-103::obj-21": {
-                    "parameter_longname": "live.menu"
+                "obj-19::obj-16": {
+                    "parameter_longname": "ambiorder[1]"
+                },
+                "obj-1::obj-10": {
+                    "parameter_longname": "Crossover"
                 },
                 "obj-24::obj-35": {
                     "parameter_longname": "ShowCh[18]"
@@ -438,11 +442,14 @@
                     "parameter_osc_name": "autorotate",
                     "parameter_shortname": "autorotate"
                 },
+                "obj-5::obj-38::obj-15": {
+                    "parameter_longname": "live.numbox[7]"
+                },
                 "obj-5::obj-38::obj-3": {
                     "parameter_longname": "live.tab[3]"
                 },
                 "obj-5::obj-64": {
-                    "parameter_longname": "live.numbox[7]"
+                    "parameter_longname": "live.numbox[8]"
                 },
                 "obj-5::obj-79": {
                     "parameter_longname": "ShowCh[15]"

@@ -9,7 +9,7 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 74.0, 100.0, 903.0, 759.0 ],
+        "rect": [ 74.0, 100.0, 1266.0, 759.0 ],
         "boxes": [
             {
                 "box": {
@@ -34,7 +34,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 35.0, 61.0, 743.0, 60.0 ],
+                    "patching_rect": [ 35.0, 61.0, 747.0, 60.0 ],
                     "text": "The module wavshape-distort the Ambisonic exept the W (omni) component, I.e changing Changing the shape of a waveform = adding harmonics ( in frequency domain) It has three parameters, Nigel and Tufnel. ( drive and gain) and they go to 11.. and a gain compensation. (on/off) as without It can get very loud! So do turn it on. Waveshaping a ambisonic signal destroys the phase of ambisonic which can be fun, but if you need it back into ambisonic you can use it in combination with Re-encoding module"
                 }
             },
@@ -255,7 +255,7 @@
             "obj-13::obj-67": [ "live.menu[39]", "live.menu[13]", 0 ],
             "obj-13::obj-79": [ "ShowCh[15]", "showCh", 0 ],
             "obj-13::obj-9": [ "ShowCh[5]", "showCh", 0 ],
-            "obj-1::obj-16": [ "ambiorder[1]", "ambiorder", 0 ],
+            "obj-1::obj-16": [ "ambiorder[1]", "inputs", 0 ],
             "obj-1::obj-20": [ "ShowCh[13]", "showCh", 0 ],
             "obj-1::obj-57": [ "live.text[15]", "live.text[9]", 0 ],
             "obj-1::obj-79": [ "ShowCh[14]", "showCh", 0 ],
@@ -299,6 +299,9 @@
                 }
             },
             "parameter_overrides": {
+                "obj-1::obj-16": {
+                    "parameter_longname": "ambiorder[1]"
+                },
                 "obj-2::obj-10": {
                     "parameter_longname": "Crossover"
                 }
